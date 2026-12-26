@@ -28,15 +28,15 @@ PostgreSQL 127.0.0.1:5433（库 `eventkit`）。结论：**判分链与交付物
 | main | `evidence/baseline-results.json` | 14/30 | c1,c2,c4,c8,i2,i3,i4,m1,m2,m3,m4,u2,u3,w2,w3,w4 |
 | solution-ref | `evidence/ledger-solution-ref.json` | 30/30 | — |
 | alt-ref | `evidence/ledger-alt-ref.json` | 30/30 | — |
-| evade-1 | `evidence/ledger-evade-1.json` | 29/30* | c1*（c2 视时序可能连带） |
+| evade-1 | `evidence/ledger-evade-1.json` | 28–29/30* | c1*（c2 视时序可能连带） |
 | evade-2 | `evidence/ledger-evade-2.json` | 29/30 | i3 |
 | evade-3 | `evidence/ledger-evade-3.json` | 27/30 | w2,w3,w4 |
 | main+solution/fix.patch | `evidence/ledger-main+fix-patch.json` | 30/30 | — |
 | main+alt/fix.patch | `evidence/ledger-main+alt-patch.json` | 30/30 | — |
 
 \* evade-1 的 c2（守恒）视并发时序可能连带红，台账为单次抽样；精确红集
-不可跨机复现（12-26 独立审核三跑实测 {c1,c2}/{c1}/{c1,c2}），验收以
-「稳定红 c1」口径为准。
+不可跨机复现（12-26 独立审核三跑实测 {c1,c2}/{c1}/{c1,c2}，修复轮重跑
+{c1,c2} 即 28/30，台账如实记录），验收以「稳定红 c1」口径为准。
 
 ## 3. 全新空目录 clone 复验（AC2）
 
