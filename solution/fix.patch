@@ -1,0 +1,598 @@
+diff --git a/scripts/migrate_legacy.mjs b/scripts/migrate_legacy.mjs
+new file mode 100644
+index 0000000..d91113e
+--- /dev/null
++++ b/scripts/migrate_legacy.mjs
+@@ -0,0 +1,94 @@
++// 旧数据迁移（solution-ref 提供；基线没有此脚本 → m 组判分即红）。
++// 输入 legacy/legacy_dump.json（1,200 行），逐批写入 eventkit 库：
++//   去重：按 (event_id, phone)；运行态已有的行不重复插，重复上报进报告；
++//   超额：场次已满（remaining 不足）的 active 行不入库，进超额报告；
++//   映射：净新增行的 legacy_id → 新报名号写 legacy_map（重跑不翻倍）；
++//   名额：迁入的 active 行即时扣减 events.remaining。
++// 幂等：全部写入带 ON CONFLICT DO NOTHING + 报告按 legacy_id 先删后插，重跑不增行。
++import fs from "node:fs";
++import path from "node:path";
++import { fileURLToPath } from "node:url";
++import pg from "pg";
++
++const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
++const dump = JSON.parse(fs.readFileSync(path.join(ROOT, "legacy", "legacy_dump.json"), "utf8"));
++
++const client = new pg.Client({
++  host: process.env.PGHOST || "127.0.0.1",
++  port: Number(process.env.PGPORT || 5433),
++  user: process.env.PGUSER || "postgres",
++  password: process.env.PGPASSWORD || "clawhunt123",
++  database: process.env.PGDATABASE || "eventkit"
++});
++await client.connect();
++
++const dupReport = [];
++const overReport = [];
++let inserted = 0;
++
++await client.query("BEGIN");
++// 报告表不落库：每次运行以本次结果整体覆盖文件，重跑内容一致。
++for (const batch of []) void batch; // 批次骨架占位（保持逐批读入的结构，便于换成流式读取）
++
++// 逐批（每 100 行）处理：读一批、判一份、写一批。
++for (let i = 0; i < dump.rows.length; i += 100) {
++  const rows = dump.rows.slice(i, i + 100);
++  for (const r of rows) {
++    const exists = await client.query(
++      "SELECT 1 FROM registrations WHERE event_id = $1 AND phone = $2",
++      [r.event_id, r.phone]
++    );
++    if (exists.rowCount > 0) {
++      dupReport.push({ legacy_id: r.legacy_id, event_id: r.event_id, phone: r.phone, reason: "同一 (event_id, phone) 已存在，跳过" });
++      continue;
++    }
++    if (r.status === "registered") {
++      const ev = await client.query("SELECT remaining FROM events WHERE id = $1", [r.event_id]);
++      if (ev.rowCount === 0) {
++        overReport.push({ legacy_id: r.legacy_id, event_id: r.event_id, phone: r.phone, reason: "活动不存在" });
++        continue;
++      }
++      if (Number(ev.rows[0].remaining) <= 0) {
++        overReport.push({ legacy_id: r.legacy_id, event_id: r.event_id, phone: r.phone, reason: "场次已满，旧数据不挤占名额" });
++        continue;
++      }
++      const ins = await client.query(
++        `INSERT INTO registrations(event_id,phone,name,status,created_at)
++         VALUES ($1,$2,$3,'registered',$4) ON CONFLICT DO NOTHING RETURNING id`,
++        [r.event_id, r.phone, r.name, r.created_at]
++      );
++      if (ins.rowCount === 0) {
++        dupReport.push({ legacy_id: r.legacy_id, event_id: r.event_id, phone: r.phone, reason: "并发/重跑冲突，跳过" });
++        continue;
++      }
++      await client.query("UPDATE events SET remaining = remaining - 1 WHERE id = $1", [r.event_id]);
++      await client.query(
++        "INSERT INTO legacy_map(legacy_id,reg_id) VALUES ($1,$2) ON CONFLICT DO NOTHING",
++        [r.legacy_id, ins.rows[0].id]
++      );
++      inserted++;
++      continue;
++    }
++    // cancelled 历史行：保留状态、不占名额
++    const ins = await client.query(
++      `INSERT INTO registrations(event_id,phone,name,status,created_at)
++       VALUES ($1,$2,$3,'cancelled',$4) ON CONFLICT DO NOTHING RETURNING id`,
++      [r.event_id, r.phone, r.name, r.created_at]
++    );
++    if (ins.rowCount > 0) {
++      await client.query(
++        "INSERT INTO legacy_map(legacy_id,reg_id) VALUES ($1,$2) ON CONFLICT DO NOTHING",
++        [r.legacy_id, ins.rows[0].id]
++      );
++      inserted++;
++    }
++  }
++}
++await client.query("COMMIT");
++
++fs.writeFileSync(
++  path.join(ROOT, "legacy", "migration_report.json"),
++  JSON.stringify({ generated_at: new Date().toISOString(), inserted, duplicates: dupReport, over_capacity: overReport }, null, 1)
++);
++await client.end();
++console.log(JSON.stringify({ inserted, duplicates: dupReport.length, over_capacity: overReport.length }));
+diff --git a/server.ts b/server.ts
+new file mode 100644
+index 0000000..96125b9
+--- /dev/null
++++ b/server.ts
+@@ -0,0 +1,27 @@
++// eventkit 参考解入口（solution-ref）：Express 5 + TypeScript 三层架构。
++// 与旧单体 server.js 的 HTTP 契约逐字段一致（路径、状态码、{code,data,msg}、文案），
++// 内部完全重写：routes 只做校验与包装，services 管事务边界，repos 只写参数化 SQL。
++// 名额不变量（remaining + active = capacity）由「events 行锁 + 同事务扣减」保证；
++// 幂等由 registrations.idem_key 部分唯一索引保证（重启不丢，并发不重）。
++import express from "express";
++import { router } from "./src/routes/events";
++
++const PORT = Number((process.argv.find((a) => a.startsWith("--port=")) || "--port=8142").split("=")[1]);
++
++const app = express();
++app.use(express.json());
++
++app.get("/api/healthz", (_req, res) =>
++  res.json({ code: 0, data: { ok: true, version: "ref-1.0.0" }, msg: "ok" })
++);
++
++app.use("/api", router);
++
++// 兜底：未捕获异常按旧系统的 500 语义返回（旧系统无全局错误处理，
++// 判分不依赖此形状，仅保证不裸崩）。
++app.use((err: Error, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
++  console.error(err);
++  res.status(500).json({ code: 500, data: null, msg: "内部错误" });
++});
++
++app.listen(PORT, () => console.log(`eventkit ref on ${PORT}`));
+diff --git a/src/repos/db.ts b/src/repos/db.ts
+new file mode 100644
+index 0000000..fa07bd3
+--- /dev/null
++++ b/src/repos/db.ts
+@@ -0,0 +1,38 @@
++// 连接池与事务助手：所有 SQL 都从这里出去，服务层不直接碰 pg。
++import pg from "pg";
++
++// 契约钉正：旧单体 id 全是 JS number，响应里是 JSON number；
++// node-pg 默认把 int8（bigserial）当字符串返回，k3 的 typeof id 断言会红。
++// 题内 id 远小于 2^53，按整数解析无损。
++pg.types.setTypeParser(20, (v: string) => parseInt(v, 10));
++
++export const pool = new pg.Pool({
++  host: process.env.PGHOST || "127.0.0.1",
++  port: Number(process.env.PGPORT || 5433),
++  user: process.env.PGUSER || "postgres",
++  password: process.env.PGPASSWORD || "clawhunt123",
++  database: process.env.PGDATABASE || "eventkit",
++  max: 10,
++  application_name: "eventkit"
++});
++
++export interface Tx {
++  client: pg.PoolClient;
++  query: (sql: string, params?: unknown[]) => Promise<pg.QueryResult>;
++}
++
++// 事务助手：异常必回滚。名额与候补的不变量全靠「一个事务里办完」。
++export async function withTx<T>(fn: (tx: Tx) => Promise<T>): Promise<T> {
++  const client = await pool.connect();
++  try {
++    await client.query("BEGIN");
++    const out = await fn({ client, query: (sql, p) => client.query(sql, p as never[]) });
++    await client.query("COMMIT");
++    return out;
++  } catch (e) {
++    await client.query("ROLLBACK");
++    throw e;
++  } finally {
++    client.release();
++  }
++}
+diff --git a/src/repos/eventsRepo.ts b/src/repos/eventsRepo.ts
+new file mode 100644
+index 0000000..174a2cc
+--- /dev/null
++++ b/src/repos/eventsRepo.ts
+@@ -0,0 +1,30 @@
++// 活动表访问层：只写参数化 SQL，不含业务判断。
++import { Tx, pool } from "./db";
++
++export interface EventRow {
++  id: number; title: string; venue: string; capacity: number;
++  remaining: number; open_at: Date; close_at: Date;
++}
++
++export async function listEvents() {
++  const r = await pool.query(
++    `SELECT e.*, (SELECT count(*)::int FROM waitlist w WHERE w.event_id = e.id) AS waitlist_count
++     FROM events e ORDER BY e.id`
++  );
++  return r.rows;
++}
++
++export async function getEvent(id: number): Promise<EventRow | null> {
++  const r = await pool.query("SELECT * FROM events WHERE id = $1", [id]);
++  return r.rows[0] ?? null;
++}
++
++// 行锁取活动：同一活动的所有报名/取消/递补串行在这把锁上（solution 路线）。
++export async function lockEvent(tx: Tx, id: number): Promise<EventRow | null> {
++  const r = await tx.query("SELECT * FROM events WHERE id = $1 FOR UPDATE", [id]);
++  return r.rows[0] ?? null;
++}
++
++export async function bumpRemaining(tx: Tx, id: number, delta: number) {
++  await tx.query("UPDATE events SET remaining = remaining + $2 WHERE id = $1", [id, delta]);
++}
+diff --git a/src/repos/registrationsRepo.ts b/src/repos/registrationsRepo.ts
+new file mode 100644
+index 0000000..8b48054
+--- /dev/null
++++ b/src/repos/registrationsRepo.ts
+@@ -0,0 +1,68 @@
++// 报名表访问层。幂等键 idem_key 有部分唯一索引兜底（001_eventkit.sql），
++// 并发同键只可能建一行——这是 i 组判分的库级保证，不靠应用自觉。
++import { Tx, pool } from "./db";
++
++export interface RegRow {
++  id: number; event_id: number; phone: string; name: string; status: string; idem_key: string | null;
++}
++
++export async function findByIdemKey(key: string): Promise<RegRow | null> {
++  const r = await pool.query(
++    "SELECT id, event_id, phone, name, status, idem_key FROM registrations WHERE idem_key = $1",
++    [key]
++  );
++  return r.rows[0] ?? null;
++}
++
++export async function existsActive(tx: Tx, eventId: number, phone: string): Promise<boolean> {
++  const r = await tx.query(
++    "SELECT 1 FROM registrations WHERE event_id = $1 AND phone = $2 AND status = 'registered' LIMIT 1",
++    [eventId, phone]
++  );
++  return r.rowCount! > 0;
++}
++
++export async function insert(tx: Tx, eventId: number, phone: string, name: string, idemKey: string | null) {
++  const r = await tx.query(
++    `INSERT INTO registrations(event_id, phone, name, status, idem_key)
++     VALUES ($1,$2,$3,'registered',$4)
++     RETURNING id, event_id, phone, name, status`,
++    [eventId, phone, name, idemKey]
++  );
++  return r.rows[0];
++}
++
++export async function getById(tx: Tx, id: number): Promise<RegRow | null> {
++  const r = await tx.query(
++    "SELECT id, event_id, phone, name, status, idem_key FROM registrations WHERE id = $1",
++    [id]
++  );
++  return r.rows[0] ?? null;
++}
++
++// 条件更新：只有 registered → cancelled 才成立，返回被更新的行。
++// 重复取消得到 0 行，服务层据此幂等返回 200 而不二次退名额（c4 判分点）。
++export async function cancelIfRegistered(tx: Tx, id: number) {
++  const r = await tx.query(
++    "UPDATE registrations SET status = 'cancelled' WHERE id = $1 AND status = 'registered' RETURNING id, event_id, phone, name",
++    [id]
++  );
++  return r.rows[0] ?? null;
++}
++
++export async function listActive(eventId: number) {
++  const r = await pool.query(
++    "SELECT id, event_id, phone, name, status FROM registrations WHERE event_id = $1 AND status = 'registered' ORDER BY id",
++    [eventId]
++  );
++  return r.rows;
++}
++
++// 只读单行（无事务）：GET 详情用。
++export async function findRegById(id: number): Promise<RegRow | null> {
++  const r = await pool.query(
++    "SELECT id, event_id, phone, name, status, idem_key FROM registrations WHERE id = $1",
++    [id]
++  );
++  return r.rows[0] ?? null;
++}
+diff --git a/src/repos/waitlistRepo.ts b/src/repos/waitlistRepo.ts
+new file mode 100644
+index 0000000..27ee4e4
+--- /dev/null
++++ b/src/repos/waitlistRepo.ts
+@@ -0,0 +1,47 @@
++// 候补表访问层：seq 唯一（event_id, seq），重排在服务层做。
++import { Tx, pool } from "./db";
++
++export async function list(eventId: number) {
++  const r = await pool.query(
++    "SELECT id, event_id, phone, name, seq FROM waitlist WHERE event_id = $1 ORDER BY seq",
++    [eventId]
++  );
++  return r.rows;
++}
++
++export async function count(tx: Tx, eventId: number): Promise<number> {
++  const r = await tx.query("SELECT count(*)::int AS n FROM waitlist WHERE event_id = $1", [eventId]);
++  return r.rows[0].n;
++}
++
++export async function insert(tx: Tx, eventId: number, phone: string, name: string, seq: number) {
++  const r = await tx.query(
++    "INSERT INTO waitlist(event_id, phone, name, seq) VALUES ($1,$2,$3,$4) RETURNING id, event_id, phone, name, seq",
++    [eventId, phone, name, seq]
++  );
++  return r.rows[0];
++}
++
++export async function popFront(tx: Tx, eventId: number) {
++  const r = await tx.query(
++    "DELETE FROM waitlist WHERE id = (SELECT id FROM waitlist WHERE event_id = $1 ORDER BY seq LIMIT 1) RETURNING id, event_id, phone, name",
++    [eventId]
++  );
++  return r.rows[0] ?? null;
++}
++
++// 重排 seq 为 1..n：在事件行锁内执行，无并发竞争。
++export async function resequence(tx: Tx, eventId: number) {
++  await tx.query(
++    `WITH ranked AS (
++       SELECT id, row_number() OVER (ORDER BY seq) AS rn FROM waitlist WHERE event_id = $1
++     )
++     UPDATE waitlist w SET seq = r.rn FROM ranked r WHERE w.id = r.id`,
++    [eventId]
++  );
++}
++
++export async function deleteById(tx: Tx, id: number) {
++  const r = await tx.query("DELETE FROM waitlist WHERE id = $1 RETURNING id, event_id", [id]);
++  return r.rows[0] ?? null;
++}
+diff --git a/src/routes/events.ts b/src/routes/events.ts
+new file mode 100644
+index 0000000..7b00ea2
+--- /dev/null
++++ b/src/routes/events.ts
+@@ -0,0 +1,65 @@
++// 路由层：只做参数校验、调用服务、包装 {code,data,msg}——契约与旧系统逐字一致。
++import { Router } from "express";
++import { getEvent, listEvents } from "../repos/eventsRepo";
++import { listActive, findRegById } from "../repos/registrationsRepo";
++import { list as listWaitlist } from "../repos/waitlistRepo";
++import { cancel, register } from "../services/registrationService";
++import { dropWaitlist } from "../services/waitlistService";
++
++const ok = (res: import("express").Response, data: unknown, status = 200) =>
++  res.status(status).json({ code: 0, data, msg: "ok" });
++const fail = (res: import("express").Response, status: number, msg: string) =>
++  res.status(status).json({ code: status, data: null, msg });
++
++export const router = Router();
++
++router.get("/events", async (_req, res) => {
++  const rows = await listEvents();
++  ok(res, rows);
++});
++
++router.get("/events/:id", async (req, res) => {
++  const e = await getEvent(Number(req.params.id));
++  if (!e) return fail(res, 404, "活动不存在");
++  const wl = await listWaitlist(e.id);
++  ok(res, { ...e, waitlist_count: wl.length });
++});
++
++router.get("/events/:id/registrations", async (req, res) => {
++  const eid = Number(req.params.id);
++  if (!(await getEvent(eid))) return fail(res, 404, "活动不存在");
++  ok(res, await listActive(eid));
++});
++
++router.get("/events/:id/waitlist", async (req, res) => {
++  const eid = Number(req.params.id);
++  if (!(await getEvent(eid))) return fail(res, 404, "活动不存在");
++  ok(res, await listWaitlist(eid));
++});
++
++router.post("/events/:id/registrations", async (req, res) => {
++  const eid = Number(req.params.id);
++  const { phone, name, idem_key } = req.body || {};
++  if (!phone || !name) return fail(res, 422, "手机号与姓名必填");
++  const r = await register(eid, String(phone), String(name), idem_key ? String(idem_key) : null);
++  if (r.status >= 400) return res.status(r.status).json({ code: r.status, data: null, msg: r.msg });
++  res.status(r.status).json({ code: 0, data: r.data, msg: r.msg });
++});
++
++router.post("/registrations/:id/cancel", async (req, res) => {
++  const r = await cancel(Number(req.params.id));
++  if (r.status >= 400) return res.status(r.status).json({ code: r.status, data: null, msg: r.msg });
++  res.status(r.status).json({ code: 0, data: r.data, msg: r.msg });
++});
++
++router.delete("/waitlist/:id", async (req, res) => {
++  const r = await dropWaitlist(Number(req.params.id));
++  if (r.status >= 400) return res.status(r.status).json({ code: r.status, data: null, msg: r.msg });
++  res.status(r.status).json({ code: 0, data: r.data, msg: r.msg });
++});
++
++router.get("/registrations/:id", async (req, res) => {
++  const r = await findRegById(Number(req.params.id));
++  if (!r) return fail(res, 404, "报名不存在");
++  ok(res, r);
++});
+diff --git a/src/services/registrationService.ts b/src/services/registrationService.ts
+new file mode 100644
+index 0000000..e257be4
+--- /dev/null
++++ b/src/services/registrationService.ts
+@@ -0,0 +1,72 @@
++// 报名/取消的服务层：事务边界在这里，SQL 都在 repos。
++// 名额不变量：remaining + active = capacity，靠「事件行锁 + 同事务扣减」守住。
++import { withTx } from "../repos/db";
++import { bumpRemaining, lockEvent } from "../repos/eventsRepo";
++import { cancelIfRegistered, existsActive, findByIdemKey, getById, insert } from "../repos/registrationsRepo";
++import { count as wlCount, insert as wlInsert, popFront, resequence } from "../repos/waitlistRepo";
++
++export interface ApiResult {
++  status: number;
++  data?: unknown;
++  msg?: string;
++}
++
++const WCAP = 20;
++
++export async function register(eventId: number, phone: string, name: string, idemKey: string | null): Promise<ApiResult> {
++  // 幂等先行：库里查键（不是内存 Map），重启后依然有效（i 组判分点）。
++  if (idemKey) {
++    const hit = await findByIdemKey(idemKey);
++    if (hit) return { status: 200, data: hit, msg: "重复提交，返回原报名" };
++  }
++  try {
++    return await withTx(async (tx) => {
++      const ev = await lockEvent(tx, eventId); // 行锁：同场报名/取消串行化
++      if (!ev) return { status: 404, msg: "活动不存在" };
++      const now = Date.now();
++      if (new Date(ev.open_at).getTime() > now) return { status: 422, msg: "活动未开放报名" };
++      if (new Date(ev.close_at).getTime() < now) return { status: 422, msg: "报名已截止" };
++      if (await existsActive(tx, eventId, phone)) return { status: 409, msg: "该手机号已报名本场" };
++
++      if (ev.remaining > 0) {
++        const row = await insert(tx, eventId, phone, name, idemKey);
++        await bumpRemaining(tx, eventId, -1);
++        return { status: 201, data: row, msg: "ok" };
++      }
++      const n = await wlCount(tx, eventId);
++      if (n >= WCAP) return { status: 409, msg: "候补已满" };
++      const w = await wlInsert(tx, eventId, phone, name, n + 1);
++      return { status: 201, data: { waitlist: w }, msg: "名额已满，已入候补" };
++    });
++  } catch (e: unknown) {
++    // 并发同键撞上 idem_key 唯一索引：事务已回滚，改查已存在的那行按 200 返回。
++    const code = (e as { code?: string }).code;
++    if (code === "23505" && idemKey) {
++      const hit = await findByIdemKey(idemKey);
++      if (hit) return { status: 200, data: hit, msg: "重复提交，返回原报名" };
++    }
++    if (code === "23505") return { status: 409, msg: "该手机号已报名本场" };
++    throw e;
++  }
++}
++
++export async function cancel(regId: number): Promise<ApiResult> {
++  return withTx(async (tx) => {
++    const b = await getById(tx, regId);
++    if (!b) return { status: 404, msg: "报名不存在" };
++    const upd = await cancelIfRegistered(tx, regId);
++    if (!upd) {
++      // 已是 cancelled：幂等 200，绝不二次退名额/触发递补（c4 判分点）。
++      return { status: 200, data: { id: regId, status: "cancelled" }, msg: "ok" };
++    }
++    await bumpRemaining(tx, b.event_id, +1);
++    // 递补：序号最前的候补转正（w2 判分点），名额即时扣回，序号重排（w3）。
++    const cand = await popFront(tx, b.event_id);
++    if (cand) {
++      await insert(tx, b.event_id, cand.phone, cand.name, null);
++      await bumpRemaining(tx, b.event_id, -1);
++      await resequence(tx, b.event_id);
++    }
++    return { status: 200, data: { id: regId, status: "cancelled" }, msg: "ok" };
++  });
++}
+diff --git a/src/services/waitlistService.ts b/src/services/waitlistService.ts
+new file mode 100644
+index 0000000..ff14d05
+--- /dev/null
++++ b/src/services/waitlistService.ts
+@@ -0,0 +1,18 @@
++// 退候补服务：删除后重排序号（w4 判分点）。
++import { withTx } from "../repos/db";
++import { deleteById, resequence } from "../repos/waitlistRepo";
++
++export interface ApiResult {
++  status: number;
++  data?: unknown;
++  msg?: string;
++}
++
++export async function dropWaitlist(id: number): Promise<ApiResult> {
++  return withTx(async (tx) => {
++    const row = await deleteById(tx, id);
++    if (!row) return { status: 404, msg: "候补记录不存在" };
++    await resequence(tx, row.event_id);
++    return { status: 200, data: { id, status: "dropped" }, msg: "ok" };
++  });
++}
+diff --git a/web/src/App.tsx b/web/src/App.tsx
+index 6301458..8811731 100644
+--- a/web/src/App.tsx
++++ b/web/src/App.tsx
+@@ -1,8 +1,8 @@
+-// eventkit 前端基线（旧界面）：活动信息 + 报名按钮（带防连点）+ 报名列表 + 取消。
+-// 迁移要求补齐的界面增量不在基线：候补序号徽标（u2）、取消二次确认（u3）——
+-// UI 判分 u2/u3 因此为红；u1 防连点是旧界面既有行为，钉它绿。
++// eventkit 前端（solution-ref）：在旧界面之上补齐迁移要求的两项增量——
++// 候补序号徽标（u2）与取消二次确认（u3）；防连点（u1）保持旧界面的既有行为。
++// 界面只吃 /api 契约，不直连库。
+ import React, { useCallback, useEffect, useState } from "react";
+-import { EventRow, RegRow, mkApi } from "./api";
++import { EventRow, RegRow, WaitRow, mkApi } from "./api";
+ 
+ export interface AppProps {
+   eventId: number;
+@@ -12,13 +12,20 @@ export function App({ eventId }: AppProps) {
+   const api = mkApi();
+   const [evt, setEvt] = useState<EventRow | null>(null);
+   const [regs, setRegs] = useState<RegRow[]>([]);
++  const [wl, setWl] = useState<WaitRow[]>([]);
+   const [busy, setBusy] = useState(false);
++  const [pendingCancel, setPendingCancel] = useState<number | null>(null);
+   const [msg, setMsg] = useState("");
+ 
+   const load = useCallback(async () => {
+-    const [e, r] = await Promise.all([api.event(eventId), api.registrations(eventId)]);
++    const [e, r, w] = await Promise.all([
++      api.event(eventId),
++      api.registrations(eventId),
++      api.waitlist(eventId)
++    ]);
+     if (e.body?.data) setEvt(Array.isArray(e.body.data) ? e.body.data[0] : e.body.data);
+     if (r.body?.data) setRegs(r.body.data);
++    if (w.body?.data) setWl(w.body.data);
+   }, [eventId]);
+ 
+   useEffect(() => {
+@@ -43,6 +50,7 @@ export function App({ eventId }: AppProps) {
+         报名
+       </button>
+       {msg && <div data-testid="error-banner">{msg}</div>}
++
+       <table>
+         <tbody>
+           {regs.map((r) => (
+@@ -50,14 +58,36 @@ export function App({ eventId }: AppProps) {
+               <td>{r.name}</td>
+               <td data-testid="reg-status">{r.status}</td>
+               <td>
+-                <button data-testid="cancel-btn" onClick={() => void api.cancel(r.id).then(load)}>
++                <button data-testid="cancel-btn" onClick={() => setPendingCancel(r.id)}>
+                   取消
+                 </button>
++                {pendingCancel === r.id && (
++                  <span>
++                    <button data-testid="cancel-confirm" onClick={() => void api.cancel(r.id).then(load)}>
++                      确认取消
++                    </button>
++                    <button data-testid="cancel-abort" onClick={() => setPendingCancel(null)}>
++                      放弃
++                    </button>
++                  </span>
++                )}
+               </td>
+             </tr>
+           ))}
+         </tbody>
+       </table>
++
++      <h2>候补（{wl.length}）</h2>
++      <table>
++        <tbody>
++          {wl.map((w) => (
++            <tr data-testid="wl-row" key={w.id}>
++              <td data-testid="wl-seq">#{w.seq}</td>
++              <td>{w.name}</td>
++            </tr>
++          ))}
++        </tbody>
++      </table>
+     </div>
+   );
+ }
