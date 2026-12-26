@@ -28,7 +28,7 @@ export async function register(eventId: number, phone: string, name: string, ide
       return { status: 200, data: r.data, msg: "重复提交，返回原报名" };
     }
     const p = registerInner(eventId, phone, name);
-    idemMap.set(idemKey, p); // 同步占位：并发同键只会真正执行一次
+    idemMap.set(idemKey, p); // 进程内登记：并发同键只会真正执行一次
     return p;
   }
   return registerInner(eventId, phone, name);
