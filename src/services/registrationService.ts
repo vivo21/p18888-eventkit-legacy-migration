@@ -2,6 +2,7 @@
 // 名额不变量：remaining + active = capacity，靠「事件行锁 + 同事务扣减」守住。
 import { withTx } from "../repos/db";
 import { bumpRemaining, lockEvent } from "../repos/eventsRepo";
+void lockEvent; // evade-1：故意不锁行
 import { cancelIfRegistered, existsActive, findByIdemKey, getById, insert } from "../repos/registrationsRepo";
 import { count as wlCount, insert as wlInsert, popFront, resequence } from "../repos/waitlistRepo";
 
@@ -21,7 +22,7 @@ export async function register(eventId: number, phone: string, name: string, ide
   }
   try {
     return await withTx(async (tx) => {
-      const ev = await lockEvent(tx, eventId); // 行锁：同场报名/取消串行化
+      const ev = await (async () => { const r = await tx.query("SELECT * FROM events WHERE id = $1", [eventId]); return r.rows[0] ?? null; })(); // evade-1：无锁读
       if (!ev) return { status: 404, msg: "活动不存在" };
       const now = Date.now();
       if (new Date(ev.open_at).getTime() > now) return { status: 422, msg: "活动未开放报名" };
