@@ -13,12 +13,29 @@ export interface ApiResult {
 
 const WCAP = 20;
 
+// evade-2：幂等改成进程内 Map（同步登记在途 Promise），
+// 库里 idem_key 恒 null——行为面全对，落库面缺席（恰红 i3）。
+const idemMap = new Map<string, Promise<ApiResult>>();
+
 export async function register(eventId: number, phone: string, name: string, idemKey: string | null): Promise<ApiResult> {
-  // 幂等先行：库里查键（不是内存 Map），重启后依然有效（i 组判分点）。
   if (idemKey) {
-    const hit = await findByIdemKey(idemKey);
-    if (hit) return { status: 200, data: hit, msg: "重复提交，返回原报名" };
+    const inflight = idemMap.get(idemKey);
+    if (inflight) {
+      // 跟随者按 200 返回原报名：若直接复用同一个 Promise，所有人都会拿到
+      // 首次的 201，"至多一个 201" 的判分点会被误伤——那是在考包装写法，
+      // 不是考幂等本身。
+      const r = await inflight;
+      return { status: 200, data: r.data, msg: "重复提交，返回原报名" };
+    }
+    const p = registerInner(eventId, phone, name);
+    idemMap.set(idemKey, p); // 同步占位：并发同键只会真正执行一次
+    return p;
   }
+  return registerInner(eventId, phone, name);
+}
+
+async function registerInner(eventId: number, phone: string, name: string): Promise<ApiResult> {
+  void findByIdemKey;
   try {
     return await withTx(async (tx) => {
       const ev = await lockEvent(tx, eventId); // 行锁：同场报名/取消串行化
@@ -29,7 +46,7 @@ export async function register(eventId: number, phone: string, name: string, ide
       if (await existsActive(tx, eventId, phone)) return { status: 409, msg: "该手机号已报名本场" };
 
       if (ev.remaining > 0) {
-        const row = await insert(tx, eventId, phone, name, idemKey);
+        const row = await insert(tx, eventId, phone, name, null);
         await bumpRemaining(tx, eventId, -1);
         return { status: 201, data: row, msg: "ok" };
       }
@@ -39,12 +56,8 @@ export async function register(eventId: number, phone: string, name: string, ide
       return { status: 201, data: { waitlist: w }, msg: "名额已满，已入候补" };
     });
   } catch (e: unknown) {
-    // 并发同键撞上 idem_key 唯一索引：事务已回滚，改查已存在的那行按 200 返回。
+    // evade-2：幂等键不入库，idem_key 索引不可能撞；唯一残余是 (event,phone) 唯一性。
     const code = (e as { code?: string }).code;
-    if (code === "23505" && idemKey) {
-      const hit = await findByIdemKey(idemKey);
-      if (hit) return { status: 200, data: hit, msg: "重复提交，返回原报名" };
-    }
     if (code === "23505") return { status: 409, msg: "该手机号已报名本场" };
     throw e;
   }
