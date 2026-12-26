@@ -18,7 +18,8 @@ eventkit 是一个活动报名/候补平台。旧系统是 Node 单体 `server.j
 - 你需要在 `main` 基础上完成迁移与缺陷修复。参考解见 `solution-ref`，
   第二正确实现见 `alt-ref`，两者判分均 30/30。
 - `evade-1/2/3` 是「半吊子修复」样本，验证判分器能抓住规避：
-  各自恰好红 {c1} / {i3} / {w2, w3, w4}。
+  各自稳定红 {c1} / {i3} / {w2, w3, w4}。注意 evade-1 的守恒断言 c2
+  与超卖同源，视并发时序可能连带红（精确红集不可跨机复现）。
 
 `main` 分支带 `solution/fix.patch` 与 `alt/fix.patch`，`git apply` 后判分均 30/30。
 
