@@ -28,11 +28,15 @@ PostgreSQL 127.0.0.1:5433（库 `eventkit`）。结论：**判分链与交付物
 | main | `evidence/baseline-results.json` | 14/30 | c1,c2,c4,c8,i2,i3,i4,m1,m2,m3,m4,u2,u3,w2,w3,w4 |
 | solution-ref | `evidence/ledger-solution-ref.json` | 30/30 | — |
 | alt-ref | `evidence/ledger-alt-ref.json` | 30/30 | — |
-| evade-1 | `evidence/ledger-evade-1.json` | 29/30 | c1 |
+| evade-1 | `evidence/ledger-evade-1.json` | 29/30* | c1*（c2 视时序可能连带） |
 | evade-2 | `evidence/ledger-evade-2.json` | 29/30 | i3 |
 | evade-3 | `evidence/ledger-evade-3.json` | 27/30 | w2,w3,w4 |
 | main+solution/fix.patch | `evidence/ledger-main+fix-patch.json` | 30/30 | — |
 | main+alt/fix.patch | `evidence/ledger-main+alt-patch.json` | 30/30 | — |
+
+\* evade-1 的 c2（守恒）视并发时序可能连带红，台账为单次抽样；精确红集
+不可跨机复现（12-26 独立审核三跑实测 {c1,c2}/{c1}/{c1,c2}），验收以
+「稳定红 c1」口径为准。
 
 ## 3. 全新空目录 clone 复验（AC2）
 
@@ -59,7 +63,8 @@ PostgreSQL 127.0.0.1:5433（库 `eventkit`）。结论：**判分链与交付物
 
 ## 5. 反规避样本红得精确
 
-- evade-1（solution-ref 去掉活动行锁 FOR UPDATE，并发先读后扣）→ 恰好红 {c1}；
+- evade-1（solution-ref 去掉活动行锁 FOR UPDATE，并发先读后扣）→ 稳定红 {c1}；
+  c2（守恒）与超卖同源，视并发时序可能连带红，精确红集不可跨机复现；
 - evade-2（幂等改进程内 Map、库里 `idem_key` 恒 null）→ 恰好红 {i3}；
 - evade-3（取消回补名额但不做候补递补转正）→ 红 {w2, w3, w4}（与基线候补组同集）；
 
@@ -71,3 +76,16 @@ PostgreSQL 127.0.0.1:5433（库 `eventkit`）。结论：**判分链与交付物
 `候补已满`、`重复提交，返回原报名`、409/422 错误码）在 server.js / solution-ref /
 判分器里均按原文出现并断言；全库禁词扫描（工单禁词表三项，含函数名与测试名）零命中
 （本文件原先列出禁词字面量会自伤，故此处不写原文）。
+
+## 7. 审核修复轮（2026-12-26）
+
+独立审核（全新 clone 复跑 8 项矩阵，报告 `.workbuddy/audit_p18888_20261226.md`）后修复两项：
+
+- **P2-1 禁词**：`scripts/migrate_legacy.mjs` 批次骨架注释与 evade-2
+  `registrationService.ts` 同步登记注释各含工单禁词表字面量一处 → 两处注释
+  改措辞（不动代码行为），五分支提交 + 两份 fix.patch 重建 + 全库扫描复扫确认零命中。
+- **P2-2 evade-1 口径**：审核三跑实测红集 {c1,c2}/{c1}/{c1,c2}，证明「恰好红 {c1}」
+  不是确定断言 → TASK/EVIDENCE/SELF-CHECK 统一改为「稳定红 {c1}，c2 视时序
+  可能连带红」。判分器未动。
+- 修复后全矩阵重跑见 §2 表格台账；判分资产 tree 哈希不受影响（改动仅注释与文档，
+  均不在资产清单路径内）。
