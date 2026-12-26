@@ -14,6 +14,16 @@ export async function findByIdemKey(key: string): Promise<RegRow | null> {
   return r.rows[0] ?? null;
 }
 
+// 事务内版本：事务已占一条连接，若再走 pool.query 会去借第二条——
+// 并发把池占满时互相等待即死锁（首轮判分 23 例超时的根因）。
+export async function findByIdemKeyTx(tx: Tx, key: string): Promise<RegRow | null> {
+  const r = await tx.query(
+    "SELECT id, event_id, phone, name, status, idem_key FROM registrations WHERE idem_key = $1",
+    [key]
+  );
+  return r.rows[0] ?? null;
+}
+
 export async function existsActive(tx: Tx, eventId: number, phone: string): Promise<boolean> {
   const r = await tx.query(
     "SELECT 1 FROM registrations WHERE event_id = $1 AND phone = $2 AND status = 'registered' LIMIT 1",
@@ -30,6 +40,19 @@ export async function insert(tx: Tx, eventId: number, phone: string, name: strin
     [eventId, phone, name, idemKey]
   );
   return r.rows[0];
+}
+
+// alt-ref 幂等路线：乐观插入——撞 idem_key 唯一索引时 0 行返回，
+// 服务层回查已有行按 200 返回（solution 是悲观方向：先查键再插）。
+export async function insertIdempotent(tx: Tx, eventId: number, phone: string, name: string, idemKey: string) {
+  const r = await tx.query(
+    `INSERT INTO registrations(event_id, phone, name, status, idem_key)
+     VALUES ($1,$2,$3,'registered',$4)
+     ON CONFLICT (idem_key) WHERE idem_key IS NOT NULL DO NOTHING
+     RETURNING id, event_id, phone, name, status`,
+    [eventId, phone, name, idemKey]
+  );
+  return r.rows[0] ?? null;
 }
 
 export async function getById(tx: Tx, id: number): Promise<RegRow | null> {

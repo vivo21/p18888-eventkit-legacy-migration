@@ -1,8 +1,9 @@
-// eventkit 参考解入口（solution-ref）：Express 5 + TypeScript 三层架构。
-// 与旧单体 server.js 的 HTTP 契约逐字段一致（路径、状态码、{code,data,msg}、文案），
-// 内部完全重写：routes 只做校验与包装，services 管事务边界，repos 只写参数化 SQL。
-// 名额不变量（remaining + active = capacity）由「events 行锁 + 同事务扣减」保证；
-// 幂等由 registrations.idem_key 部分唯一索引保证（重启不丢，并发不重）。
+// eventkit 参考解入口（alt-ref）：同为 Express 5 + TypeScript 三层架构，
+// 但并发路线与 solution-ref 刻意不同：
+//   名额：条件 UPDATE（WHERE remaining > 0）原子扣减，不做 SELECT FOR UPDATE；
+//   幂等：乐观 INSERT ON CONFLICT DO NOTHING + 冲突回查（非先查后插）；
+//   候补序号：SQL 内 count+1 现算 + HAVING 上限守卫（非应用层计数）。
+// HTTP 契约与旧单体逐字段一致（路径、状态码、{code,data,msg}、文案）。
 import express from "express";
 import { router } from "./src/routes/events";
 
