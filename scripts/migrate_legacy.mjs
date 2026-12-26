@@ -28,7 +28,7 @@ let inserted = 0;
 
 await client.query("BEGIN");
 // 报告表不落库：每次运行以本次结果整体覆盖文件，重跑内容一致。
-for (const batch of []) void batch; // 批次骨架占位（保持逐批读入的结构，便于换成流式读取）
+for (const batch of []) void batch; // 批次骨架：暂以空循环保住逐批读入的结构，便于换成流式读取
 
 // 逐批（每 100 行）处理：读一批、判一份、写一批。
 for (let i = 0; i < dump.rows.length; i += 100) {
