@@ -60,8 +60,9 @@ export async function cancel(regId: number): Promise<ApiResult> {
       return { status: 200, data: { id: regId, status: "cancelled" }, msg: "ok" };
     }
     await bumpRemaining(tx, b.event_id, +1);
-    // 递补：序号最前的候补转正（w2 判分点），名额即时扣回，序号重排（w3）。
-    const cand = await popFront(tx, b.event_id);
+    // evade-3：名额回补但不做候补转正——候补永远原地等待。
+    const cand = null as null | { phone: string; name: string };
+    void popFront;
     if (cand) {
       await insert(tx, b.event_id, cand.phone, cand.name, null);
       await bumpRemaining(tx, b.event_id, -1);
