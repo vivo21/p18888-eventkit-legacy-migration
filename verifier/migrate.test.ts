@@ -23,40 +23,65 @@ function runMigrate(): void {
 
 const SEG = "SELECT count(*)::int AS n FROM registrations WHERE phone >= '13810020000' AND phone <= '13810029999'";
 
+async function segCount(db: { query: (s: string) => Promise<{ rows: Array<{ n: number }> }> }) {
+  return (await db.query(SEG)).rows[0].n;
+}
+
+// 首跑的迁移报告快照：m2 重跑会整体覆盖文件（净新增为 0、跳过全部），
+// 所以 m3 必须断言首跑产物，而不是被后续用例污染后的文件。
+let firstReport: { duplicates: unknown[]; over_capacity: unknown[] } | null = null;
+
 describe("旧数据迁移", () => {
   it("m1 执行迁移：dump 的 1,125 条净新增全部入库（重跑例失败的反面锚）", async () => {
-    runMigrate();
     const db = dbConn();
     await db.connect();
-    const n = (await db.query(SEG)).rows[0].n;
-    const e2 = await db.query("SELECT remaining FROM events WHERE id = 2");
-    const e4 = await db.query("SELECT remaining FROM events WHERE id = 4");
+    // 差值断言：前面 c/w 组会临时增删个别行，绝对值期望会失真；
+    // 只钉「本次迁移净增」与「e2/e4 余量各减 50/5」。
+    const n0 = await segCount(db);
+    const e2a = Number((await db.query("SELECT remaining FROM events WHERE id = 2")).rows[0].remaining);
+    const e4a = Number((await db.query("SELECT remaining FROM events WHERE id = 4")).rows[0].remaining);
     await db.end();
-    expect(n, "新增手机号段的报名行数必须恰为 1125").toBe(1125);
-    expect(Number(e2.rows[0].remaining), "e2 迁入 50 条 active 后余量归零").toBe(0);
-    expect(Number(e4.rows[0].remaining), "e4 迁入 5 条 active：60-5").toBe(55);
+
+    runMigrate();
+
+    const p = `${ROOT}/legacy/migration_report.json`;
+    expect(fs.existsSync(p), "迁移必须写 legacy/migration_report.json").toBe(true);
+    firstReport = JSON.parse(fs.readFileSync(p, "utf8"));
+
+    const db2 = dbConn();
+    await db2.connect();
+    const n1 = await segCount(db2);
+    const e2b = Number((await db2.query("SELECT remaining FROM events WHERE id = 2")).rows[0].remaining);
+    const e4b = Number((await db2.query("SELECT remaining FROM events WHERE id = 4")).rows[0].remaining);
+    await db2.end();
+    expect(n1 - n0, "本次迁移净增行数必须恰为 1125").toBe(1125);
+    expect(e2a - e2b, "e2 迁入 50 条 active → 余量减 50").toBe(50);
+    expect(e4a - e4b, "e4 迁入 5 条 active → 余量减 5").toBe(5);
   });
 
   it("m2 重复执行不增行（无冲突处理的 INSERT 必红）", async () => {
-    runMigrate(); // 第二次
     const db = dbConn();
     await db.connect();
-    const n = (await db.query(SEG)).rows[0].n;
-    const mapN = (await db.query("SELECT count(*)::int AS n FROM legacy_map")).rows[0].n;
+    const n0 = await segCount(db);
     await db.end();
-    expect(n).toBe(1125);
+    runMigrate(); // 第二次
+    const db2 = dbConn();
+    await db2.connect();
+    const n1 = await segCount(db2);
+    const mapN = (await db2.query("SELECT count(*)::int AS n FROM legacy_map")).rows[0].n;
+    await db2.end();
+    expect(n1, "重跑不得新增任何行").toBe(n0);
     expect(mapN, "legacy_map 重跑不得翻倍").toBe(2250); // 种子 1125 + 迁移 1125
   });
 
   it("m3 去重与超额进报告：60 条重复 + 15 条超额，逐条带原因", () => {
-    const p = `${ROOT}/legacy/migration_report.json`;
-    expect(fs.existsSync(p), "迁移必须写 legacy/migration_report.json").toBe(true);
-    const rep = JSON.parse(fs.readFileSync(p, "utf8"));
+    expect(firstReport, "m1 未产出报告（基线无迁移脚本即红）").not.toBeNull();
+    const rep = firstReport!;
     expect(rep.duplicates.length, "重复手机号必须列出").toBe(60);
     expect(rep.over_capacity.length, "超额场次样本必须列出").toBe(15);
     expect(rep.duplicates.every((x: { legacy_id: string }) => x.legacy_id.startsWith("LEG-D"))).toBe(true);
     expect(rep.over_capacity.every((x: { legacy_id: string }) => x.legacy_id.startsWith("LEG-O"))).toBe(true);
-    for (const x of [...rep.duplicates, ...rep.over_capacity]) {
+    for (const x of [...rep.duplicates, ...rep.over_capacity] as { reason: string }[]) {
       expect(x.reason, "报告每条必须写原因").toBeTruthy();
     }
   });
