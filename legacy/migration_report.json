@@ -1,0 +1,7208 @@
+{
+ "generated_at": "2026-12-26T09:45:36.393Z",
+ "inserted": 0,
+ "duplicates": [
+  {
+   "legacy_id": "LEG-C0338",
+   "event_id": 5,
+   "phone": "13810020338",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0064",
+   "event_id": 6,
+   "phone": "13810020064",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0994",
+   "event_id": 6,
+   "phone": "13810020994",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0947",
+   "event_id": 4,
+   "phone": "13810020947",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0444",
+   "event_id": 6,
+   "phone": "13810020444",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0284",
+   "event_id": 6,
+   "phone": "13810020284",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0395",
+   "event_id": 2,
+   "phone": "13810020395",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0886",
+   "event_id": 3,
+   "phone": "13810020886",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0689",
+   "event_id": 6,
+   "phone": "13810020689",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0747",
+   "event_id": 4,
+   "phone": "13810020747",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0940",
+   "event_id": 2,
+   "phone": "13810020940",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0993",
+   "event_id": 5,
+   "phone": "13810020993",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0482",
+   "event_id": 4,
+   "phone": "13810020482",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0892",
+   "event_id": 4,
+   "phone": "13810020892",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0855",
+   "event_id": 2,
+   "phone": "13810020855",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0807",
+   "event_id": 4,
+   "phone": "13810020807",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0008",
+   "event_id": 1,
+   "phone": "13810000009",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0516",
+   "event_id": 3,
+   "phone": "13810020516",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0500",
+   "event_id": 2,
+   "phone": "13810020500",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0310",
+   "event_id": 2,
+   "phone": "13810020310",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0839",
+   "event_id": 6,
+   "phone": "13810020839",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0784",
+   "event_id": 6,
+   "phone": "13810020784",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0037",
+   "event_id": 2,
+   "phone": "13810021106",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0786",
+   "event_id": 3,
+   "phone": "13810020786",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0110",
+   "event_id": 2,
+   "phone": "13810020110",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0474",
+   "event_id": 6,
+   "phone": "13810020474",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0745",
+   "event_id": 2,
+   "phone": "13810020745",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0051",
+   "event_id": 4,
+   "phone": "13810021120",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0796",
+   "event_id": 3,
+   "phone": "13810020796",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0476",
+   "event_id": 3,
+   "phone": "13810020476",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0424",
+   "event_id": 6,
+   "phone": "13810020424",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0492",
+   "event_id": 4,
+   "phone": "13810020492",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0403",
+   "event_id": 5,
+   "phone": "13810020403",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0876",
+   "event_id": 3,
+   "phone": "13810020876",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0605",
+   "event_id": 2,
+   "phone": "13810020605",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0226",
+   "event_id": 3,
+   "phone": "13810020226",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0819",
+   "event_id": 6,
+   "phone": "13810020819",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0449",
+   "event_id": 6,
+   "phone": "13810020449",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0720",
+   "event_id": 2,
+   "phone": "13810020720",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0802",
+   "event_id": 4,
+   "phone": "13810020802",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0126",
+   "event_id": 3,
+   "phone": "13810020126",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0664",
+   "event_id": 6,
+   "phone": "13810020664",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0935",
+   "event_id": 2,
+   "phone": "13810020935",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0008",
+   "event_id": 2,
+   "phone": "13810021077",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0053",
+   "event_id": 2,
+   "phone": "13810000054",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0507",
+   "event_id": 4,
+   "phone": "13810020507",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0018",
+   "event_id": 5,
+   "phone": "13810020018",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0910",
+   "event_id": 2,
+   "phone": "13810020910",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0504",
+   "event_id": 6,
+   "phone": "13810020504",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0684",
+   "event_id": 6,
+   "phone": "13810020684",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0281",
+   "event_id": 3,
+   "phone": "13810020281",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0620",
+   "event_id": 2,
+   "phone": "13810020620",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0005",
+   "event_id": 2,
+   "phone": "13810021074",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0012",
+   "event_id": 4,
+   "phone": "13810020012",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0245",
+   "event_id": 2,
+   "phone": "13810020245",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0614",
+   "event_id": 6,
+   "phone": "13810020614",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0623",
+   "event_id": 5,
+   "phone": "13810020623",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0887",
+   "event_id": 4,
+   "phone": "13810020887",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0136",
+   "event_id": 3,
+   "phone": "13810020136",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0914",
+   "event_id": 6,
+   "phone": "13810020914",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0711",
+   "event_id": 3,
+   "phone": "13810020711",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0588",
+   "event_id": 5,
+   "phone": "13810020588",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0022",
+   "event_id": 4,
+   "phone": "13810020022",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0798",
+   "event_id": 5,
+   "phone": "13810020798",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0019",
+   "event_id": 2,
+   "phone": "13810021088",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0751",
+   "event_id": 3,
+   "phone": "13810020751",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0565",
+   "event_id": 2,
+   "phone": "13810020565",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0894",
+   "event_id": 6,
+   "phone": "13810020894",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0585",
+   "event_id": 2,
+   "phone": "13810020585",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0577",
+   "event_id": 4,
+   "phone": "13810020577",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0006",
+   "event_id": 3,
+   "phone": "13810020006",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0007",
+   "event_id": 4,
+   "phone": "13810020007",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0128",
+   "event_id": 5,
+   "phone": "13810020128",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0471",
+   "event_id": 3,
+   "phone": "13810020471",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0174",
+   "event_id": 6,
+   "phone": "13810020174",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0378",
+   "event_id": 5,
+   "phone": "13810020378",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0224",
+   "event_id": 6,
+   "phone": "13810020224",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0357",
+   "event_id": 4,
+   "phone": "13810020357",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1049",
+   "event_id": 6,
+   "phone": "13810021049",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0629",
+   "event_id": 6,
+   "phone": "13810020629",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0694",
+   "event_id": 6,
+   "phone": "13810020694",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0043",
+   "event_id": 5,
+   "phone": "13810020043",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0006",
+   "event_id": 2,
+   "phone": "13810021075",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0864",
+   "event_id": 6,
+   "phone": "13810020864",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0493",
+   "event_id": 5,
+   "phone": "13810020493",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0695",
+   "event_id": 2,
+   "phone": "13810020695",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0451",
+   "event_id": 3,
+   "phone": "13810020451",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0052",
+   "event_id": 2,
+   "phone": "13810000053",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0730",
+   "event_id": 2,
+   "phone": "13810020730",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0238",
+   "event_id": 5,
+   "phone": "13810020238",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0632",
+   "event_id": 4,
+   "phone": "13810020632",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0382",
+   "event_id": 4,
+   "phone": "13810020382",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0042",
+   "event_id": 1,
+   "phone": "13810000043",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0063",
+   "event_id": 5,
+   "phone": "13810020063",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0084",
+   "event_id": 6,
+   "phone": "13810020084",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1039",
+   "event_id": 6,
+   "phone": "13810021039",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0003",
+   "event_id": 2,
+   "phone": "13810021072",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0120",
+   "event_id": 2,
+   "phone": "13810020120",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0438",
+   "event_id": 5,
+   "phone": "13810020438",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0972",
+   "event_id": 4,
+   "phone": "13810020972",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0594",
+   "event_id": 6,
+   "phone": "13810020594",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0911",
+   "event_id": 3,
+   "phone": "13810020911",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0484",
+   "event_id": 6,
+   "phone": "13810020484",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0050",
+   "event_id": 2,
+   "phone": "13810000051",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0170",
+   "event_id": 2,
+   "phone": "13810020170",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0967",
+   "event_id": 4,
+   "phone": "13810020967",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0363",
+   "event_id": 5,
+   "phone": "13810020363",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0237",
+   "event_id": 4,
+   "phone": "13810020237",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0868",
+   "event_id": 5,
+   "phone": "13810020868",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0401",
+   "event_id": 3,
+   "phone": "13810020401",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0506",
+   "event_id": 3,
+   "phone": "13810020506",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0035",
+   "event_id": 2,
+   "phone": "13810020035",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1047",
+   "event_id": 4,
+   "phone": "13810021047",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0584",
+   "event_id": 6,
+   "phone": "13810020584",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0889",
+   "event_id": 6,
+   "phone": "13810020889",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0729",
+   "event_id": 6,
+   "phone": "13810020729",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0056",
+   "event_id": 3,
+   "phone": "13810020056",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0956",
+   "event_id": 3,
+   "phone": "13810020956",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0552",
+   "event_id": 4,
+   "phone": "13810020552",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0722",
+   "event_id": 4,
+   "phone": "13810020722",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0765",
+   "event_id": 2,
+   "phone": "13810020765",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0137",
+   "event_id": 4,
+   "phone": "13810020137",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0569",
+   "event_id": 6,
+   "phone": "13810020569",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0221",
+   "event_id": 3,
+   "phone": "13810020221",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0488",
+   "event_id": 5,
+   "phone": "13810020488",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0346",
+   "event_id": 3,
+   "phone": "13810020346",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0754",
+   "event_id": 6,
+   "phone": "13810020754",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0157",
+   "event_id": 4,
+   "phone": "13810020157",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0519",
+   "event_id": 6,
+   "phone": "13810020519",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0805",
+   "event_id": 2,
+   "phone": "13810020805",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0148",
+   "event_id": 5,
+   "phone": "13810020148",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0854",
+   "event_id": 6,
+   "phone": "13810020854",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0520",
+   "event_id": 2,
+   "phone": "13810020520",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0046",
+   "event_id": 3,
+   "phone": "13810020046",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0587",
+   "event_id": 4,
+   "phone": "13810020587",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0472",
+   "event_id": 4,
+   "phone": "13810020472",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1044",
+   "event_id": 6,
+   "phone": "13810021044",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0740",
+   "event_id": 2,
+   "phone": "13810020740",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0214",
+   "event_id": 6,
+   "phone": "13810020214",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0234",
+   "event_id": 6,
+   "phone": "13810020234",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0456",
+   "event_id": 3,
+   "phone": "13810020456",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0909",
+   "event_id": 6,
+   "phone": "13810020909",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0528",
+   "event_id": 5,
+   "phone": "13810020528",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0812",
+   "event_id": 4,
+   "phone": "13810020812",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0059",
+   "event_id": 6,
+   "phone": "13810020059",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0185",
+   "event_id": 2,
+   "phone": "13810020185",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0888",
+   "event_id": 5,
+   "phone": "13810020888",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0002",
+   "event_id": 4,
+   "phone": "13810020002",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0673",
+   "event_id": 5,
+   "phone": "13810020673",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1058",
+   "event_id": 5,
+   "phone": "13810021058",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0399",
+   "event_id": 6,
+   "phone": "13810020399",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0590",
+   "event_id": 2,
+   "phone": "13810020590",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0513",
+   "event_id": 5,
+   "phone": "13810020513",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0783",
+   "event_id": 5,
+   "phone": "13810020783",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0611",
+   "event_id": 3,
+   "phone": "13810020611",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0012",
+   "event_id": 2,
+   "phone": "13810021081",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0570",
+   "event_id": 2,
+   "phone": "13810020570",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0227",
+   "event_id": 4,
+   "phone": "13810020227",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0576",
+   "event_id": 3,
+   "phone": "13810020576",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1051",
+   "event_id": 3,
+   "phone": "13810021051",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0497",
+   "event_id": 4,
+   "phone": "13810020497",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0004",
+   "event_id": 2,
+   "phone": "13810021073",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1017",
+   "event_id": 4,
+   "phone": "13810021017",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0899",
+   "event_id": 6,
+   "phone": "13810020899",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0182",
+   "event_id": 4,
+   "phone": "13810020182",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0302",
+   "event_id": 4,
+   "phone": "13810020302",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0450",
+   "event_id": 2,
+   "phone": "13810020450",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0737",
+   "event_id": 4,
+   "phone": "13810020737",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0715",
+   "event_id": 2,
+   "phone": "13810020715",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0009",
+   "event_id": 2,
+   "phone": "13810021078",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0483",
+   "event_id": 5,
+   "phone": "13810020483",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0463",
+   "event_id": 5,
+   "phone": "13810020463",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0159",
+   "event_id": 6,
+   "phone": "13810020159",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0977",
+   "event_id": 4,
+   "phone": "13810020977",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0596",
+   "event_id": 3,
+   "phone": "13810020596",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0152",
+   "event_id": 4,
+   "phone": "13810020152",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0462",
+   "event_id": 4,
+   "phone": "13810020462",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0670",
+   "event_id": 2,
+   "phone": "13810020670",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0056",
+   "event_id": 2,
+   "phone": "13810000057",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0092",
+   "event_id": 4,
+   "phone": "13810020092",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0040",
+   "event_id": 2,
+   "phone": "13810020040",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0055",
+   "event_id": 2,
+   "phone": "13810020055",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0946",
+   "event_id": 3,
+   "phone": "13810020946",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0305",
+   "event_id": 2,
+   "phone": "13810020305",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0313",
+   "event_id": 5,
+   "phone": "13810020313",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0428",
+   "event_id": 5,
+   "phone": "13810020428",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0578",
+   "event_id": 5,
+   "phone": "13810020578",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0606",
+   "event_id": 3,
+   "phone": "13810020606",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0850",
+   "event_id": 2,
+   "phone": "13810020850",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1005",
+   "event_id": 2,
+   "phone": "13810021005",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0501",
+   "event_id": 3,
+   "phone": "13810020501",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0913",
+   "event_id": 5,
+   "phone": "13810020913",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0845",
+   "event_id": 2,
+   "phone": "13810020845",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0020",
+   "event_id": 2,
+   "phone": "13810021089",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0200",
+   "event_id": 2,
+   "phone": "13810020200",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0954",
+   "event_id": 6,
+   "phone": "13810020954",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0077",
+   "event_id": 4,
+   "phone": "13810020077",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0347",
+   "event_id": 4,
+   "phone": "13810020347",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0859",
+   "event_id": 6,
+   "phone": "13810020859",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0211",
+   "event_id": 3,
+   "phone": "13810020211",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0645",
+   "event_id": 2,
+   "phone": "13810020645",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0613",
+   "event_id": 5,
+   "phone": "13810020613",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0598",
+   "event_id": 5,
+   "phone": "13810020598",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0628",
+   "event_id": 5,
+   "phone": "13810020628",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0799",
+   "event_id": 6,
+   "phone": "13810020799",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0921",
+   "event_id": 3,
+   "phone": "13810020921",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0604",
+   "event_id": 6,
+   "phone": "13810020604",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0058",
+   "event_id": 2,
+   "phone": "13810000059",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0915",
+   "event_id": 2,
+   "phone": "13810020915",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0017",
+   "event_id": 1,
+   "phone": "13810000018",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1024",
+   "event_id": 6,
+   "phone": "13810021024",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0427",
+   "event_id": 4,
+   "phone": "13810020427",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0875",
+   "event_id": 2,
+   "phone": "13810020875",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0045",
+   "event_id": 2,
+   "phone": "13810021114",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0884",
+   "event_id": 6,
+   "phone": "13810020884",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0083",
+   "event_id": 5,
+   "phone": "13810020083",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0671",
+   "event_id": 3,
+   "phone": "13810020671",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0445",
+   "event_id": 2,
+   "phone": "13810020445",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0024",
+   "event_id": 1,
+   "phone": "13810000025",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0477",
+   "event_id": 4,
+   "phone": "13810020477",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0217",
+   "event_id": 4,
+   "phone": "13810020217",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0094",
+   "event_id": 6,
+   "phone": "13810020094",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0142",
+   "event_id": 4,
+   "phone": "13810020142",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0138",
+   "event_id": 5,
+   "phone": "13810020138",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0990",
+   "event_id": 2,
+   "phone": "13810020990",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1036",
+   "event_id": 3,
+   "phone": "13810021036",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0129",
+   "event_id": 6,
+   "phone": "13810020129",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0029",
+   "event_id": 6,
+   "phone": "13810020029",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0912",
+   "event_id": 4,
+   "phone": "13810020912",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0648",
+   "event_id": 5,
+   "phone": "13810020648",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0761",
+   "event_id": 3,
+   "phone": "13810020761",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0034",
+   "event_id": 6,
+   "phone": "13810020034",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0732",
+   "event_id": 4,
+   "phone": "13810020732",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0348",
+   "event_id": 5,
+   "phone": "13810020348",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0734",
+   "event_id": 6,
+   "phone": "13810020734",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0779",
+   "event_id": 6,
+   "phone": "13810020779",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0078",
+   "event_id": 5,
+   "phone": "13810020078",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0531",
+   "event_id": 3,
+   "phone": "13810020531",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0010",
+   "event_id": 2,
+   "phone": "13810020010",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0685",
+   "event_id": 2,
+   "phone": "13810020685",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0841",
+   "event_id": 3,
+   "phone": "13810020841",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0455",
+   "event_id": 2,
+   "phone": "13810020455",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0386",
+   "event_id": 3,
+   "phone": "13810020386",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0105",
+   "event_id": 2,
+   "phone": "13810020105",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0048",
+   "event_id": 2,
+   "phone": "13810021117",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0704",
+   "event_id": 6,
+   "phone": "13810020704",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0861",
+   "event_id": 3,
+   "phone": "13810020861",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0359",
+   "event_id": 6,
+   "phone": "13810020359",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0527",
+   "event_id": 4,
+   "phone": "13810020527",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1026",
+   "event_id": 3,
+   "phone": "13810021026",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0377",
+   "event_id": 4,
+   "phone": "13810020377",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0222",
+   "event_id": 4,
+   "phone": "13810020222",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0571",
+   "event_id": 3,
+   "phone": "13810020571",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0622",
+   "event_id": 4,
+   "phone": "13810020622",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0496",
+   "event_id": 3,
+   "phone": "13810020496",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0880",
+   "event_id": 2,
+   "phone": "13810020880",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0000",
+   "event_id": 1,
+   "phone": "13810000001",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0097",
+   "event_id": 4,
+   "phone": "13810020097",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0031",
+   "event_id": 3,
+   "phone": "13810020031",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0549",
+   "event_id": 6,
+   "phone": "13810020549",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0998",
+   "event_id": 5,
+   "phone": "13810020998",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0597",
+   "event_id": 4,
+   "phone": "13810020597",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0161",
+   "event_id": 3,
+   "phone": "13810020161",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0920",
+   "event_id": 2,
+   "phone": "13810020920",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0941",
+   "event_id": 3,
+   "phone": "13810020941",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0916",
+   "event_id": 3,
+   "phone": "13810020916",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0045",
+   "event_id": 2,
+   "phone": "13810020045",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0390",
+   "event_id": 2,
+   "phone": "13810020390",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0169",
+   "event_id": 6,
+   "phone": "13810020169",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0060",
+   "event_id": 2,
+   "phone": "13810020060",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0929",
+   "event_id": 6,
+   "phone": "13810020929",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0328",
+   "event_id": 5,
+   "phone": "13810020328",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0354",
+   "event_id": 6,
+   "phone": "13810020354",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0669",
+   "event_id": 6,
+   "phone": "13810020669",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0964",
+   "event_id": 6,
+   "phone": "13810020964",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0068",
+   "event_id": 5,
+   "phone": "13810020068",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1025",
+   "event_id": 2,
+   "phone": "13810021025",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1065",
+   "event_id": 2,
+   "phone": "13810021065",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1034",
+   "event_id": 6,
+   "phone": "13810021034",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0644",
+   "event_id": 6,
+   "phone": "13810020644",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0753",
+   "event_id": 5,
+   "phone": "13810020753",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0678",
+   "event_id": 5,
+   "phone": "13810020678",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0718",
+   "event_id": 5,
+   "phone": "13810020718",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0766",
+   "event_id": 3,
+   "phone": "13810020766",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0021",
+   "event_id": 3,
+   "phone": "13810020021",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0985",
+   "event_id": 2,
+   "phone": "13810020985",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0478",
+   "event_id": 5,
+   "phone": "13810020478",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0733",
+   "event_id": 5,
+   "phone": "13810020733",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0061",
+   "event_id": 3,
+   "phone": "13810020061",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0505",
+   "event_id": 2,
+   "phone": "13810020505",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0452",
+   "event_id": 4,
+   "phone": "13810020452",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1011",
+   "event_id": 3,
+   "phone": "13810021011",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0415",
+   "event_id": 2,
+   "phone": "13810020415",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0049",
+   "event_id": 2,
+   "phone": "13810021118",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0047",
+   "event_id": 2,
+   "phone": "13810021116",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0691",
+   "event_id": 3,
+   "phone": "13810020691",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0039",
+   "event_id": 1,
+   "phone": "13810000040",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0567",
+   "event_id": 4,
+   "phone": "13810020567",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0593",
+   "event_id": 5,
+   "phone": "13810020593",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0716",
+   "event_id": 3,
+   "phone": "13810020716",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0106",
+   "event_id": 3,
+   "phone": "13810020106",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0934",
+   "event_id": 6,
+   "phone": "13810020934",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0417",
+   "event_id": 4,
+   "phone": "13810020417",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0808",
+   "event_id": 5,
+   "phone": "13810020808",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0037",
+   "event_id": 1,
+   "phone": "13810000038",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0502",
+   "event_id": 4,
+   "phone": "13810020502",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0376",
+   "event_id": 3,
+   "phone": "13810020376",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0742",
+   "event_id": 4,
+   "phone": "13810020742",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0556",
+   "event_id": 3,
+   "phone": "13810020556",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0767",
+   "event_id": 4,
+   "phone": "13810020767",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0032",
+   "event_id": 4,
+   "phone": "13810020032",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0950",
+   "event_id": 2,
+   "phone": "13810020950",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0939",
+   "event_id": 6,
+   "phone": "13810020939",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0970",
+   "event_id": 2,
+   "phone": "13810020970",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0820",
+   "event_id": 2,
+   "phone": "13810020820",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0088",
+   "event_id": 5,
+   "phone": "13810020088",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0216",
+   "event_id": 3,
+   "phone": "13810020216",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0030",
+   "event_id": 2,
+   "phone": "13810020030",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0124",
+   "event_id": 6,
+   "phone": "13810020124",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0661",
+   "event_id": 3,
+   "phone": "13810020661",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0774",
+   "event_id": 6,
+   "phone": "13810020774",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0410",
+   "event_id": 2,
+   "phone": "13810020410",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0261",
+   "event_id": 3,
+   "phone": "13810020261",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0574",
+   "event_id": 6,
+   "phone": "13810020574",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1012",
+   "event_id": 4,
+   "phone": "13810021012",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0411",
+   "event_id": 3,
+   "phone": "13810020411",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0818",
+   "event_id": 5,
+   "phone": "13810020818",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1027",
+   "event_id": 4,
+   "phone": "13810021027",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0727",
+   "event_id": 4,
+   "phone": "13810020727",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0437",
+   "event_id": 4,
+   "phone": "13810020437",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0019",
+   "event_id": 1,
+   "phone": "13810000020",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0795",
+   "event_id": 2,
+   "phone": "13810020795",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0265",
+   "event_id": 2,
+   "phone": "13810020265",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0966",
+   "event_id": 3,
+   "phone": "13810020966",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0312",
+   "event_id": 4,
+   "phone": "13810020312",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0337",
+   "event_id": 4,
+   "phone": "13810020337",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0535",
+   "event_id": 2,
+   "phone": "13810020535",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0013",
+   "event_id": 1,
+   "phone": "13810000014",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0166",
+   "event_id": 3,
+   "phone": "13810020166",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0525",
+   "event_id": 2,
+   "phone": "13810020525",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0781",
+   "event_id": 3,
+   "phone": "13810020781",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0053",
+   "event_id": 4,
+   "phone": "13810021122",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0303",
+   "event_id": 5,
+   "phone": "13810020303",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0757",
+   "event_id": 4,
+   "phone": "13810020757",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0031",
+   "event_id": 1,
+   "phone": "13810000032",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0027",
+   "event_id": 2,
+   "phone": "13810021096",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0602",
+   "event_id": 4,
+   "phone": "13810020602",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0024",
+   "event_id": 6,
+   "phone": "13810020024",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0642",
+   "event_id": 4,
+   "phone": "13810020642",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0443",
+   "event_id": 5,
+   "phone": "13810020443",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0871",
+   "event_id": 3,
+   "phone": "13810020871",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0882",
+   "event_id": 4,
+   "phone": "13810020882",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0040",
+   "event_id": 2,
+   "phone": "13810021109",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0615",
+   "event_id": 2,
+   "phone": "13810020615",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0023",
+   "event_id": 1,
+   "phone": "13810000024",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0047",
+   "event_id": 4,
+   "phone": "13810020047",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0999",
+   "event_id": 6,
+   "phone": "13810020999",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0086",
+   "event_id": 3,
+   "phone": "13810020086",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0846",
+   "event_id": 3,
+   "phone": "13810020846",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0298",
+   "event_id": 5,
+   "phone": "13810020298",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0034",
+   "event_id": 1,
+   "phone": "13810000035",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0583",
+   "event_id": 5,
+   "phone": "13810020583",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0023",
+   "event_id": 5,
+   "phone": "13810020023",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0251",
+   "event_id": 3,
+   "phone": "13810020251",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0065",
+   "event_id": 2,
+   "phone": "13810020065",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0033",
+   "event_id": 1,
+   "phone": "13810000034",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0326",
+   "event_id": 3,
+   "phone": "13810020326",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0936",
+   "event_id": 3,
+   "phone": "13810020936",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0112",
+   "event_id": 4,
+   "phone": "13810020112",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0113",
+   "event_id": 5,
+   "phone": "13810020113",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1019",
+   "event_id": 6,
+   "phone": "13810021019",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0015",
+   "event_id": 2,
+   "phone": "13810021084",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1060",
+   "event_id": 2,
+   "phone": "13810021060",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0300",
+   "event_id": 2,
+   "phone": "13810020300",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0041",
+   "event_id": 3,
+   "phone": "13810020041",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0789",
+   "event_id": 6,
+   "phone": "13810020789",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0130",
+   "event_id": 2,
+   "phone": "13810020130",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0125",
+   "event_id": 2,
+   "phone": "13810020125",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0951",
+   "event_id": 3,
+   "phone": "13810020951",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0422",
+   "event_id": 4,
+   "phone": "13810020422",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0744",
+   "event_id": 6,
+   "phone": "13810020744",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0466",
+   "event_id": 3,
+   "phone": "13810020466",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0616",
+   "event_id": 3,
+   "phone": "13810020616",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0811",
+   "event_id": 3,
+   "phone": "13810020811",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0186",
+   "event_id": 3,
+   "phone": "13810020186",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0429",
+   "event_id": 6,
+   "phone": "13810020429",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0076",
+   "event_id": 3,
+   "phone": "13810020076",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0013",
+   "event_id": 2,
+   "phone": "13810021082",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0511",
+   "event_id": 3,
+   "phone": "13810020511",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0355",
+   "event_id": 2,
+   "phone": "13810020355",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0193",
+   "event_id": 5,
+   "phone": "13810020193",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0003",
+   "event_id": 1,
+   "phone": "13810000004",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0692",
+   "event_id": 4,
+   "phone": "13810020692",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0974",
+   "event_id": 6,
+   "phone": "13810020974",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0414",
+   "event_id": 6,
+   "phone": "13810020414",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0609",
+   "event_id": 6,
+   "phone": "13810020609",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0763",
+   "event_id": 5,
+   "phone": "13810020763",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0067",
+   "event_id": 4,
+   "phone": "13810020067",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0515",
+   "event_id": 2,
+   "phone": "13810020515",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0187",
+   "event_id": 4,
+   "phone": "13810020187",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0001",
+   "event_id": 1,
+   "phone": "13810000002",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0050",
+   "event_id": 2,
+   "phone": "13810021119",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0041",
+   "event_id": 2,
+   "phone": "13810021110",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0206",
+   "event_id": 3,
+   "phone": "13810020206",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0721",
+   "event_id": 3,
+   "phone": "13810020721",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0017",
+   "event_id": 4,
+   "phone": "13810020017",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0327",
+   "event_id": 4,
+   "phone": "13810020327",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0756",
+   "event_id": 3,
+   "phone": "13810020756",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0674",
+   "event_id": 6,
+   "phone": "13810020674",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0255",
+   "event_id": 2,
+   "phone": "13810020255",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0055",
+   "event_id": 4,
+   "phone": "13810021124",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0195",
+   "event_id": 2,
+   "phone": "13810020195",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0309",
+   "event_id": 6,
+   "phone": "13810020309",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1007",
+   "event_id": 4,
+   "phone": "13810021007",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0246",
+   "event_id": 3,
+   "phone": "13810020246",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0971",
+   "event_id": 3,
+   "phone": "13810020971",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0829",
+   "event_id": 6,
+   "phone": "13810020829",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0448",
+   "event_id": 5,
+   "phone": "13810020448",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0902",
+   "event_id": 4,
+   "phone": "13810020902",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0952",
+   "event_id": 4,
+   "phone": "13810020952",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0700",
+   "event_id": 2,
+   "phone": "13810020700",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0023",
+   "event_id": 2,
+   "phone": "13810021092",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0292",
+   "event_id": 4,
+   "phone": "13810020292",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0150",
+   "event_id": 2,
+   "phone": "13810020150",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0040",
+   "event_id": 1,
+   "phone": "13810000041",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0260",
+   "event_id": 2,
+   "phone": "13810020260",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0442",
+   "event_id": 4,
+   "phone": "13810020442",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0874",
+   "event_id": 6,
+   "phone": "13810020874",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0146",
+   "event_id": 3,
+   "phone": "13810020146",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0380",
+   "event_id": 2,
+   "phone": "13810020380",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0254",
+   "event_id": 6,
+   "phone": "13810020254",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0118",
+   "event_id": 5,
+   "phone": "13810020118",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0178",
+   "event_id": 5,
+   "phone": "13810020178",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0081",
+   "event_id": 3,
+   "phone": "13810020081",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0055",
+   "event_id": 2,
+   "phone": "13810000056",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1066",
+   "event_id": 3,
+   "phone": "13810021066",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0687",
+   "event_id": 4,
+   "phone": "13810020687",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0022",
+   "event_id": 1,
+   "phone": "13810000023",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0878",
+   "event_id": 5,
+   "phone": "13810020878",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0405",
+   "event_id": 2,
+   "phone": "13810020405",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0564",
+   "event_id": 6,
+   "phone": "13810020564",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0659",
+   "event_id": 6,
+   "phone": "13810020659",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0353",
+   "event_id": 5,
+   "phone": "13810020353",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0277",
+   "event_id": 4,
+   "phone": "13810020277",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0266",
+   "event_id": 3,
+   "phone": "13810020266",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0780",
+   "event_id": 2,
+   "phone": "13810020780",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0070",
+   "event_id": 2,
+   "phone": "13810020070",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0860",
+   "event_id": 2,
+   "phone": "13810020860",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0021",
+   "event_id": 2,
+   "phone": "13810021090",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1045",
+   "event_id": 2,
+   "phone": "13810021045",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0961",
+   "event_id": 3,
+   "phone": "13810020961",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0599",
+   "event_id": 6,
+   "phone": "13810020599",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0330",
+   "event_id": 2,
+   "phone": "13810020330",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0285",
+   "event_id": 2,
+   "phone": "13810020285",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0304",
+   "event_id": 6,
+   "phone": "13810020304",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1028",
+   "event_id": 5,
+   "phone": "13810021028",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0758",
+   "event_id": 5,
+   "phone": "13810020758",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0030",
+   "event_id": 1,
+   "phone": "13810000031",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0436",
+   "event_id": 3,
+   "phone": "13810020436",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0960",
+   "event_id": 2,
+   "phone": "13810020960",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0582",
+   "event_id": 4,
+   "phone": "13810020582",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0269",
+   "event_id": 6,
+   "phone": "13810020269",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0172",
+   "event_id": 4,
+   "phone": "13810020172",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0332",
+   "event_id": 4,
+   "phone": "13810020332",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0010",
+   "event_id": 2,
+   "phone": "13810021079",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0283",
+   "event_id": 5,
+   "phone": "13810020283",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0007",
+   "event_id": 1,
+   "phone": "13810000008",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0102",
+   "event_id": 4,
+   "phone": "13810020102",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0054",
+   "event_id": 6,
+   "phone": "13810020054",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0666",
+   "event_id": 3,
+   "phone": "13810020666",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0467",
+   "event_id": 4,
+   "phone": "13810020467",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0925",
+   "event_id": 2,
+   "phone": "13810020925",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0489",
+   "event_id": 6,
+   "phone": "13810020489",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0188",
+   "event_id": 5,
+   "phone": "13810020188",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0202",
+   "event_id": 4,
+   "phone": "13810020202",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0853",
+   "event_id": 5,
+   "phone": "13810020853",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0082",
+   "event_id": 4,
+   "phone": "13810020082",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0526",
+   "event_id": 3,
+   "phone": "13810020526",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0016",
+   "event_id": 1,
+   "phone": "13810000017",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0634",
+   "event_id": 6,
+   "phone": "13810020634",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0002",
+   "event_id": 1,
+   "phone": "13810000003",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0562",
+   "event_id": 4,
+   "phone": "13810020562",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0075",
+   "event_id": 2,
+   "phone": "13810020075",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0870",
+   "event_id": 2,
+   "phone": "13810020870",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0290",
+   "event_id": 2,
+   "phone": "13810020290",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0981",
+   "event_id": 3,
+   "phone": "13810020981",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0793",
+   "event_id": 5,
+   "phone": "13810020793",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0199",
+   "event_id": 6,
+   "phone": "13810020199",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0029",
+   "event_id": 1,
+   "phone": "13810000030",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0524",
+   "event_id": 6,
+   "phone": "13810020524",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0557",
+   "event_id": 4,
+   "phone": "13810020557",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0095",
+   "event_id": 2,
+   "phone": "13810020095",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0514",
+   "event_id": 6,
+   "phone": "13810020514",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0247",
+   "event_id": 4,
+   "phone": "13810020247",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0831",
+   "event_id": 3,
+   "phone": "13810020831",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0223",
+   "event_id": 5,
+   "phone": "13810020223",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0995",
+   "event_id": 2,
+   "phone": "13810020995",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0036",
+   "event_id": 2,
+   "phone": "13810021105",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0111",
+   "event_id": 3,
+   "phone": "13810020111",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1035",
+   "event_id": 2,
+   "phone": "13810021035",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0036",
+   "event_id": 3,
+   "phone": "13810020036",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0762",
+   "event_id": 4,
+   "phone": "13810020762",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0098",
+   "event_id": 5,
+   "phone": "13810020098",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0057",
+   "event_id": 4,
+   "phone": "13810020057",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0944",
+   "event_id": 6,
+   "phone": "13810020944",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0248",
+   "event_id": 5,
+   "phone": "13810020248",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0167",
+   "event_id": 4,
+   "phone": "13810020167",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0321",
+   "event_id": 3,
+   "phone": "13810020321",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0236",
+   "event_id": 3,
+   "phone": "13810020236",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0547",
+   "event_id": 4,
+   "phone": "13810020547",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0413",
+   "event_id": 5,
+   "phone": "13810020413",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0218",
+   "event_id": 5,
+   "phone": "13810020218",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0362",
+   "event_id": 4,
+   "phone": "13810020362",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0324",
+   "event_id": 6,
+   "phone": "13810020324",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0358",
+   "event_id": 5,
+   "phone": "13810020358",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0953",
+   "event_id": 5,
+   "phone": "13810020953",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0164",
+   "event_id": 6,
+   "phone": "13810020164",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0287",
+   "event_id": 4,
+   "phone": "13810020287",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0014",
+   "event_id": 1,
+   "phone": "13810000015",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0640",
+   "event_id": 2,
+   "phone": "13810020640",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0893",
+   "event_id": 5,
+   "phone": "13810020893",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0572",
+   "event_id": 4,
+   "phone": "13810020572",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0717",
+   "event_id": 4,
+   "phone": "13810020717",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0220",
+   "event_id": 2,
+   "phone": "13810020220",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0179",
+   "event_id": 6,
+   "phone": "13810020179",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0432",
+   "event_id": 4,
+   "phone": "13810020432",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0160",
+   "event_id": 2,
+   "phone": "13810020160",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0518",
+   "event_id": 5,
+   "phone": "13810020518",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0209",
+   "event_id": 6,
+   "phone": "13810020209",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0676",
+   "event_id": 3,
+   "phone": "13810020676",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0297",
+   "event_id": 4,
+   "phone": "13810020297",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0196",
+   "event_id": 3,
+   "phone": "13810020196",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0276",
+   "event_id": 3,
+   "phone": "13810020276",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0475",
+   "event_id": 2,
+   "phone": "13810020475",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0020",
+   "event_id": 2,
+   "phone": "13810020020",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0776",
+   "event_id": 3,
+   "phone": "13810020776",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0600",
+   "event_id": 2,
+   "phone": "13810020600",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0809",
+   "event_id": 6,
+   "phone": "13810020809",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0037",
+   "event_id": 4,
+   "phone": "13810020037",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0498",
+   "event_id": 5,
+   "phone": "13810020498",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1013",
+   "event_id": 5,
+   "phone": "13810021013",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0710",
+   "event_id": 2,
+   "phone": "13810020710",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0962",
+   "event_id": 4,
+   "phone": "13810020962",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1032",
+   "event_id": 4,
+   "phone": "13810021032",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0772",
+   "event_id": 4,
+   "phone": "13810020772",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0996",
+   "event_id": 3,
+   "phone": "13810020996",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0759",
+   "event_id": 6,
+   "phone": "13810020759",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1046",
+   "event_id": 3,
+   "phone": "13810021046",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0668",
+   "event_id": 5,
+   "phone": "13810020668",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0190",
+   "event_id": 2,
+   "phone": "13810020190",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0883",
+   "event_id": 5,
+   "phone": "13810020883",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0028",
+   "event_id": 1,
+   "phone": "13810000029",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0826",
+   "event_id": 3,
+   "phone": "13810020826",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0345",
+   "event_id": 2,
+   "phone": "13810020345",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0624",
+   "event_id": 6,
+   "phone": "13810020624",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0235",
+   "event_id": 2,
+   "phone": "13810020235",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0035",
+   "event_id": 1,
+   "phone": "13810000036",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0274",
+   "event_id": 6,
+   "phone": "13810020274",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0275",
+   "event_id": 2,
+   "phone": "13810020275",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0903",
+   "event_id": 5,
+   "phone": "13810020903",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0657",
+   "event_id": 4,
+   "phone": "13810020657",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0536",
+   "event_id": 3,
+   "phone": "13810020536",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0016",
+   "event_id": 3,
+   "phone": "13810020016",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0062",
+   "event_id": 4,
+   "phone": "13810020062",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0054",
+   "event_id": 2,
+   "phone": "13810000055",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0425",
+   "event_id": 2,
+   "phone": "13810020425",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0633",
+   "event_id": 5,
+   "phone": "13810020633",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0198",
+   "event_id": 5,
+   "phone": "13810020198",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0175",
+   "event_id": 2,
+   "phone": "13810020175",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0509",
+   "event_id": 6,
+   "phone": "13810020509",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0922",
+   "event_id": 4,
+   "phone": "13810020922",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1002",
+   "event_id": 4,
+   "phone": "13810021002",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0162",
+   "event_id": 4,
+   "phone": "13810020162",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0923",
+   "event_id": 5,
+   "phone": "13810020923",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0895",
+   "event_id": 2,
+   "phone": "13810020895",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0117",
+   "event_id": 4,
+   "phone": "13810020117",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0503",
+   "event_id": 5,
+   "phone": "13810020503",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0607",
+   "event_id": 4,
+   "phone": "13810020607",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0724",
+   "event_id": 6,
+   "phone": "13810020724",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0997",
+   "event_id": 4,
+   "phone": "13810020997",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0270",
+   "event_id": 2,
+   "phone": "13810020270",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0537",
+   "event_id": 4,
+   "phone": "13810020537",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0701",
+   "event_id": 3,
+   "phone": "13810020701",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1057",
+   "event_id": 4,
+   "phone": "13810021057",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0343",
+   "event_id": 5,
+   "phone": "13810020343",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0580",
+   "event_id": 2,
+   "phone": "13810020580",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1042",
+   "event_id": 4,
+   "phone": "13810021042",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0029",
+   "event_id": 2,
+   "phone": "13810021098",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0814",
+   "event_id": 6,
+   "phone": "13810020814",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1033",
+   "event_id": 5,
+   "phone": "13810021033",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0025",
+   "event_id": 2,
+   "phone": "13810020025",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0072",
+   "event_id": 4,
+   "phone": "13810020072",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0980",
+   "event_id": 2,
+   "phone": "13810020980",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0145",
+   "event_id": 2,
+   "phone": "13810020145",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0017",
+   "event_id": 2,
+   "phone": "13810021086",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0314",
+   "event_id": 6,
+   "phone": "13810020314",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0340",
+   "event_id": 2,
+   "phone": "13810020340",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0183",
+   "event_id": 5,
+   "phone": "13810020183",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0568",
+   "event_id": 5,
+   "phone": "13810020568",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0473",
+   "event_id": 5,
+   "phone": "13810020473",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0402",
+   "event_id": 4,
+   "phone": "13810020402",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0782",
+   "event_id": 4,
+   "phone": "13810020782",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0364",
+   "event_id": 6,
+   "phone": "13810020364",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0385",
+   "event_id": 2,
+   "phone": "13810020385",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0879",
+   "event_id": 6,
+   "phone": "13810020879",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0286",
+   "event_id": 3,
+   "phone": "13810020286",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0586",
+   "event_id": 3,
+   "phone": "13810020586",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0374",
+   "event_id": 6,
+   "phone": "13810020374",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0459",
+   "event_id": 6,
+   "phone": "13810020459",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0066",
+   "event_id": 3,
+   "phone": "13810020066",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0032",
+   "event_id": 1,
+   "phone": "13810000033",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0919",
+   "event_id": 6,
+   "phone": "13810020919",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0460",
+   "event_id": 2,
+   "phone": "13810020460",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0278",
+   "event_id": 5,
+   "phone": "13810020278",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0696",
+   "event_id": 3,
+   "phone": "13810020696",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0014",
+   "event_id": 6,
+   "phone": "13810020014",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1068",
+   "event_id": 5,
+   "phone": "13810021068",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0041",
+   "event_id": 1,
+   "phone": "13810000042",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0341",
+   "event_id": 3,
+   "phone": "13810020341",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0048",
+   "event_id": 5,
+   "phone": "13810020048",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0769",
+   "event_id": 6,
+   "phone": "13810020769",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0862",
+   "event_id": 4,
+   "phone": "13810020862",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0653",
+   "event_id": 5,
+   "phone": "13810020653",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0619",
+   "event_id": 6,
+   "phone": "13810020619",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0004",
+   "event_id": 6,
+   "phone": "13810020004",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0315",
+   "event_id": 2,
+   "phone": "13810020315",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0189",
+   "event_id": 6,
+   "phone": "13810020189",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0360",
+   "event_id": 2,
+   "phone": "13810020360",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0268",
+   "event_id": 5,
+   "phone": "13810020268",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0212",
+   "event_id": 4,
+   "phone": "13810020212",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0018",
+   "event_id": 2,
+   "phone": "13810021087",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0918",
+   "event_id": 5,
+   "phone": "13810020918",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0205",
+   "event_id": 2,
+   "phone": "13810020205",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1063",
+   "event_id": 5,
+   "phone": "13810021063",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0184",
+   "event_id": 6,
+   "phone": "13810020184",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0794",
+   "event_id": 6,
+   "phone": "13810020794",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0051",
+   "event_id": 2,
+   "phone": "13810000052",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0011",
+   "event_id": 2,
+   "phone": "13810021080",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0738",
+   "event_id": 5,
+   "phone": "13810020738",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0770",
+   "event_id": 2,
+   "phone": "13810020770",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0834",
+   "event_id": 6,
+   "phone": "13810020834",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0180",
+   "event_id": 2,
+   "phone": "13810020180",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0768",
+   "event_id": 5,
+   "phone": "13810020768",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1059",
+   "event_id": 6,
+   "phone": "13810021059",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0371",
+   "event_id": 3,
+   "phone": "13810020371",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0804",
+   "event_id": 6,
+   "phone": "13810020804",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0646",
+   "event_id": 3,
+   "phone": "13810020646",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0153",
+   "event_id": 5,
+   "phone": "13810020153",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0555",
+   "event_id": 2,
+   "phone": "13810020555",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0044",
+   "event_id": 1,
+   "phone": "13810000045",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0800",
+   "event_id": 2,
+   "phone": "13810020800",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0610",
+   "event_id": 2,
+   "phone": "13810020610",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0924",
+   "event_id": 6,
+   "phone": "13810020924",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0824",
+   "event_id": 6,
+   "phone": "13810020824",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0926",
+   "event_id": 3,
+   "phone": "13810020926",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0431",
+   "event_id": 3,
+   "phone": "13810020431",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0025",
+   "event_id": 2,
+   "phone": "13810021094",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0979",
+   "event_id": 6,
+   "phone": "13810020979",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0109",
+   "event_id": 6,
+   "phone": "13810020109",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0635",
+   "event_id": 2,
+   "phone": "13810020635",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0039",
+   "event_id": 2,
+   "phone": "13810021108",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1015",
+   "event_id": 2,
+   "phone": "13810021015",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0778",
+   "event_id": 5,
+   "phone": "13810020778",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0969",
+   "event_id": 6,
+   "phone": "13810020969",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0591",
+   "event_id": 3,
+   "phone": "13810020591",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0135",
+   "event_id": 2,
+   "phone": "13810020135",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1022",
+   "event_id": 4,
+   "phone": "13810021022",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0686",
+   "event_id": 3,
+   "phone": "13810020686",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0132",
+   "event_id": 4,
+   "phone": "13810020132",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0723",
+   "event_id": 5,
+   "phone": "13810020723",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0028",
+   "event_id": 5,
+   "phone": "13810020028",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0433",
+   "event_id": 5,
+   "phone": "13810020433",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0948",
+   "event_id": 5,
+   "phone": "13810020948",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0263",
+   "event_id": 5,
+   "phone": "13810020263",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0004",
+   "event_id": 1,
+   "phone": "13810000005",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0708",
+   "event_id": 5,
+   "phone": "13810020708",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0842",
+   "event_id": 4,
+   "phone": "13810020842",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0581",
+   "event_id": 3,
+   "phone": "13810020581",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0643",
+   "event_id": 5,
+   "phone": "13810020643",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0468",
+   "event_id": 5,
+   "phone": "13810020468",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0384",
+   "event_id": 6,
+   "phone": "13810020384",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0121",
+   "event_id": 3,
+   "phone": "13810020121",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0419",
+   "event_id": 6,
+   "phone": "13810020419",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0626",
+   "event_id": 3,
+   "phone": "13810020626",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0866",
+   "event_id": 3,
+   "phone": "13810020866",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0397",
+   "event_id": 4,
+   "phone": "13810020397",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0905",
+   "event_id": 2,
+   "phone": "13810020905",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0203",
+   "event_id": 5,
+   "phone": "13810020203",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1048",
+   "event_id": 5,
+   "phone": "13810021048",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0057",
+   "event_id": 2,
+   "phone": "13810000058",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0706",
+   "event_id": 3,
+   "phone": "13810020706",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0381",
+   "event_id": 3,
+   "phone": "13810020381",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0005",
+   "event_id": 2,
+   "phone": "13810020005",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1001",
+   "event_id": 3,
+   "phone": "13810021001",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0001",
+   "event_id": 2,
+   "phone": "13810021070",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0890",
+   "event_id": 2,
+   "phone": "13810020890",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0107",
+   "event_id": 4,
+   "phone": "13810020107",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0612",
+   "event_id": 4,
+   "phone": "13810020612",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0517",
+   "event_id": 4,
+   "phone": "13810020517",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0621",
+   "event_id": 3,
+   "phone": "13810020621",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0215",
+   "event_id": 2,
+   "phone": "13810020215",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0368",
+   "event_id": 5,
+   "phone": "13810020368",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0957",
+   "event_id": 4,
+   "phone": "13810020957",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0558",
+   "event_id": 5,
+   "phone": "13810020558",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0499",
+   "event_id": 6,
+   "phone": "13810020499",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0008",
+   "event_id": 5,
+   "phone": "13810020008",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0510",
+   "event_id": 2,
+   "phone": "13810020510",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0735",
+   "event_id": 2,
+   "phone": "13810020735",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0228",
+   "event_id": 5,
+   "phone": "13810020228",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0608",
+   "event_id": 5,
+   "phone": "13810020608",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0264",
+   "event_id": 6,
+   "phone": "13810020264",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0801",
+   "event_id": 3,
+   "phone": "13810020801",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0406",
+   "event_id": 3,
+   "phone": "13810020406",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0705",
+   "event_id": 2,
+   "phone": "13810020705",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0660",
+   "event_id": 2,
+   "phone": "13810020660",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0204",
+   "event_id": 6,
+   "phone": "13810020204",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0225",
+   "event_id": 2,
+   "phone": "13810020225",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0418",
+   "event_id": 5,
+   "phone": "13810020418",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0096",
+   "event_id": 3,
+   "phone": "13810020096",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0900",
+   "event_id": 2,
+   "phone": "13810020900",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0813",
+   "event_id": 5,
+   "phone": "13810020813",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0672",
+   "event_id": 4,
+   "phone": "13810020672",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0792",
+   "event_id": 4,
+   "phone": "13810020792",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0316",
+   "event_id": 3,
+   "phone": "13810020316",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0453",
+   "event_id": 5,
+   "phone": "13810020453",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0369",
+   "event_id": 6,
+   "phone": "13810020369",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0051",
+   "event_id": 3,
+   "phone": "13810020051",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0018",
+   "event_id": 1,
+   "phone": "13810000019",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0917",
+   "event_id": 4,
+   "phone": "13810020917",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0240",
+   "event_id": 2,
+   "phone": "13810020240",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0192",
+   "event_id": 4,
+   "phone": "13810020192",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0461",
+   "event_id": 3,
+   "phone": "13810020461",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0655",
+   "event_id": 2,
+   "phone": "13810020655",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0790",
+   "event_id": 2,
+   "phone": "13810020790",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0080",
+   "event_id": 2,
+   "phone": "13810020080",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0087",
+   "event_id": 4,
+   "phone": "13810020087",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0872",
+   "event_id": 4,
+   "phone": "13810020872",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0373",
+   "event_id": 5,
+   "phone": "13810020373",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0208",
+   "event_id": 5,
+   "phone": "13810020208",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0165",
+   "event_id": 2,
+   "phone": "13810020165",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1023",
+   "event_id": 5,
+   "phone": "13810021023",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0171",
+   "event_id": 3,
+   "phone": "13810020171",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0335",
+   "event_id": 2,
+   "phone": "13810020335",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0319",
+   "event_id": 6,
+   "phone": "13810020319",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0719",
+   "event_id": 6,
+   "phone": "13810020719",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0407",
+   "event_id": 4,
+   "phone": "13810020407",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0752",
+   "event_id": 4,
+   "phone": "13810020752",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0085",
+   "event_id": 2,
+   "phone": "13810020085",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0817",
+   "event_id": 4,
+   "phone": "13810020817",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0541",
+   "event_id": 3,
+   "phone": "13810020541",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0365",
+   "event_id": 2,
+   "phone": "13810020365",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0038",
+   "event_id": 1,
+   "phone": "13810000039",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0863",
+   "event_id": 5,
+   "phone": "13810020863",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0891",
+   "event_id": 3,
+   "phone": "13810020891",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0388",
+   "event_id": 5,
+   "phone": "13810020388",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0009",
+   "event_id": 1,
+   "phone": "13810000010",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0301",
+   "event_id": 3,
+   "phone": "13810020301",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1054",
+   "event_id": 6,
+   "phone": "13810021054",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0423",
+   "event_id": 5,
+   "phone": "13810020423",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0943",
+   "event_id": 5,
+   "phone": "13810020943",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1006",
+   "event_id": 3,
+   "phone": "13810021006",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0677",
+   "event_id": 4,
+   "phone": "13810020677",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0927",
+   "event_id": 4,
+   "phone": "13810020927",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0256",
+   "event_id": 3,
+   "phone": "13810020256",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0007",
+   "event_id": 2,
+   "phone": "13810021076",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0123",
+   "event_id": 5,
+   "phone": "13810020123",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1053",
+   "event_id": 5,
+   "phone": "13810021053",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0984",
+   "event_id": 6,
+   "phone": "13810020984",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0992",
+   "event_id": 4,
+   "phone": "13810020992",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1016",
+   "event_id": 3,
+   "phone": "13810021016",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0764",
+   "event_id": 6,
+   "phone": "13810020764",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0575",
+   "event_id": 2,
+   "phone": "13810020575",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0560",
+   "event_id": 2,
+   "phone": "13810020560",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0356",
+   "event_id": 3,
+   "phone": "13810020356",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0494",
+   "event_id": 6,
+   "phone": "13810020494",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0230",
+   "event_id": 2,
+   "phone": "13810020230",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0325",
+   "event_id": 2,
+   "phone": "13810020325",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0013",
+   "event_id": 5,
+   "phone": "13810020013",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0127",
+   "event_id": 4,
+   "phone": "13810020127",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0344",
+   "event_id": 6,
+   "phone": "13810020344",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0375",
+   "event_id": 2,
+   "phone": "13810020375",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0631",
+   "event_id": 3,
+   "phone": "13810020631",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0046",
+   "event_id": 2,
+   "phone": "13810021115",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0398",
+   "event_id": 5,
+   "phone": "13810020398",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0865",
+   "event_id": 2,
+   "phone": "13810020865",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0897",
+   "event_id": 4,
+   "phone": "13810020897",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0231",
+   "event_id": 3,
+   "phone": "13810020231",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0042",
+   "event_id": 4,
+   "phone": "13810020042",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0847",
+   "event_id": 4,
+   "phone": "13810020847",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0512",
+   "event_id": 4,
+   "phone": "13810020512",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0435",
+   "event_id": 2,
+   "phone": "13810020435",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0713",
+   "event_id": 5,
+   "phone": "13810020713",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0548",
+   "event_id": 5,
+   "phone": "13810020548",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0589",
+   "event_id": 6,
+   "phone": "13810020589",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0906",
+   "event_id": 3,
+   "phone": "13810020906",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0982",
+   "event_id": 4,
+   "phone": "13810020982",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0885",
+   "event_id": 2,
+   "phone": "13810020885",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0681",
+   "event_id": 3,
+   "phone": "13810020681",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1018",
+   "event_id": 5,
+   "phone": "13810021018",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0454",
+   "event_id": 6,
+   "phone": "13810020454",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0480",
+   "event_id": 2,
+   "phone": "13810020480",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0249",
+   "event_id": 6,
+   "phone": "13810020249",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0014",
+   "event_id": 2,
+   "phone": "13810021083",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0011",
+   "event_id": 3,
+   "phone": "13810020011",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0262",
+   "event_id": 4,
+   "phone": "13810020262",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0656",
+   "event_id": 3,
+   "phone": "13810020656",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0618",
+   "event_id": 5,
+   "phone": "13810020618",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0229",
+   "event_id": 6,
+   "phone": "13810020229",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0233",
+   "event_id": 5,
+   "phone": "13810020233",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0542",
+   "event_id": 4,
+   "phone": "13810020542",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0481",
+   "event_id": 3,
+   "phone": "13810020481",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0244",
+   "event_id": 6,
+   "phone": "13810020244",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0104",
+   "event_id": 6,
+   "phone": "13810020104",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0627",
+   "event_id": 4,
+   "phone": "13810020627",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0351",
+   "event_id": 3,
+   "phone": "13810020351",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1004",
+   "event_id": 6,
+   "phone": "13810021004",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0288",
+   "event_id": 5,
+   "phone": "13810020288",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0318",
+   "event_id": 5,
+   "phone": "13810020318",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0408",
+   "event_id": 5,
+   "phone": "13810020408",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0147",
+   "event_id": 4,
+   "phone": "13810020147",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0458",
+   "event_id": 5,
+   "phone": "13810020458",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0650",
+   "event_id": 2,
+   "phone": "13810020650",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0945",
+   "event_id": 2,
+   "phone": "13810020945",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0134",
+   "event_id": 6,
+   "phone": "13810020134",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0630",
+   "event_id": 2,
+   "phone": "13810020630",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0387",
+   "event_id": 4,
+   "phone": "13810020387",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0383",
+   "event_id": 5,
+   "phone": "13810020383",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0294",
+   "event_id": 6,
+   "phone": "13810020294",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0031",
+   "event_id": 2,
+   "phone": "13810021100",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0296",
+   "event_id": 3,
+   "phone": "13810020296",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0881",
+   "event_id": 3,
+   "phone": "13810020881",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0978",
+   "event_id": 5,
+   "phone": "13810020978",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0760",
+   "event_id": 2,
+   "phone": "13810020760",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0785",
+   "event_id": 2,
+   "phone": "13810020785",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0334",
+   "event_id": 6,
+   "phone": "13810020334",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1040",
+   "event_id": 2,
+   "phone": "13810021040",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0579",
+   "event_id": 6,
+   "phone": "13810020579",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0649",
+   "event_id": 6,
+   "phone": "13810020649",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0054",
+   "event_id": 4,
+   "phone": "13810021123",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0955",
+   "event_id": 2,
+   "phone": "13810020955",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0441",
+   "event_id": 3,
+   "phone": "13810020441",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0177",
+   "event_id": 4,
+   "phone": "13810020177",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0959",
+   "event_id": 6,
+   "phone": "13810020959",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0069",
+   "event_id": 6,
+   "phone": "13810020069",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0027",
+   "event_id": 4,
+   "phone": "13810020027",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1067",
+   "event_id": 4,
+   "phone": "13810021067",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0201",
+   "event_id": 3,
+   "phone": "13810020201",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0028",
+   "event_id": 2,
+   "phone": "13810021097",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0372",
+   "event_id": 4,
+   "phone": "13810020372",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0709",
+   "event_id": 6,
+   "phone": "13810020709",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0307",
+   "event_id": 4,
+   "phone": "13810020307",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0011",
+   "event_id": 1,
+   "phone": "13810000012",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0561",
+   "event_id": 3,
+   "phone": "13810020561",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0446",
+   "event_id": 3,
+   "phone": "13810020446",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1052",
+   "event_id": 4,
+   "phone": "13810021052",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0840",
+   "event_id": 2,
+   "phone": "13810020840",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0540",
+   "event_id": 2,
+   "phone": "13810020540",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0554",
+   "event_id": 6,
+   "phone": "13810020554",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0047",
+   "event_id": 1,
+   "phone": "13810000048",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0046",
+   "event_id": 1,
+   "phone": "13810000047",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0329",
+   "event_id": 6,
+   "phone": "13810020329",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0416",
+   "event_id": 3,
+   "phone": "13810020416",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0698",
+   "event_id": 5,
+   "phone": "13810020698",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0856",
+   "event_id": 3,
+   "phone": "13810020856",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0539",
+   "event_id": 6,
+   "phone": "13810020539",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1038",
+   "event_id": 5,
+   "phone": "13810021038",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0775",
+   "event_id": 2,
+   "phone": "13810020775",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0933",
+   "event_id": 5,
+   "phone": "13810020933",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0457",
+   "event_id": 4,
+   "phone": "13810020457",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0168",
+   "event_id": 5,
+   "phone": "13810020168",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0090",
+   "event_id": 2,
+   "phone": "13810020090",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0679",
+   "event_id": 6,
+   "phone": "13810020679",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0958",
+   "event_id": 5,
+   "phone": "13810020958",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0837",
+   "event_id": 4,
+   "phone": "13810020837",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0748",
+   "event_id": 5,
+   "phone": "13810020748",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0322",
+   "event_id": 4,
+   "phone": "13810020322",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0949",
+   "event_id": 6,
+   "phone": "13810020949",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0295",
+   "event_id": 2,
+   "phone": "13810020295",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0306",
+   "event_id": 3,
+   "phone": "13810020306",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1041",
+   "event_id": 3,
+   "phone": "13810021041",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0073",
+   "event_id": 5,
+   "phone": "13810020073",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0323",
+   "event_id": 5,
+   "phone": "13810020323",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0490",
+   "event_id": 2,
+   "phone": "13810020490",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0336",
+   "event_id": 3,
+   "phone": "13810020336",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0731",
+   "event_id": 3,
+   "phone": "13810020731",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0680",
+   "event_id": 2,
+   "phone": "13810020680",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0232",
+   "event_id": 4,
+   "phone": "13810020232",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0487",
+   "event_id": 4,
+   "phone": "13810020487",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0749",
+   "event_id": 6,
+   "phone": "13810020749",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0823",
+   "event_id": 5,
+   "phone": "13810020823",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0534",
+   "event_id": 6,
+   "phone": "13810020534",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0409",
+   "event_id": 6,
+   "phone": "13810020409",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0006",
+   "event_id": 1,
+   "phone": "13810000007",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0273",
+   "event_id": 5,
+   "phone": "13810020273",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0396",
+   "event_id": 3,
+   "phone": "13810020396",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0181",
+   "event_id": 3,
+   "phone": "13810020181",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0154",
+   "event_id": 6,
+   "phone": "13810020154",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0320",
+   "event_id": 2,
+   "phone": "13810020320",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0741",
+   "event_id": 3,
+   "phone": "13810020741",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0331",
+   "event_id": 3,
+   "phone": "13810020331",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0849",
+   "event_id": 6,
+   "phone": "13810020849",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0938",
+   "event_id": 5,
+   "phone": "13810020938",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0595",
+   "event_id": 2,
+   "phone": "13810020595",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0848",
+   "event_id": 5,
+   "phone": "13810020848",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0022",
+   "event_id": 2,
+   "phone": "13810021091",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0091",
+   "event_id": 3,
+   "phone": "13810020091",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0573",
+   "event_id": 5,
+   "phone": "13810020573",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0194",
+   "event_id": 6,
+   "phone": "13810020194",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0976",
+   "event_id": 3,
+   "phone": "13810020976",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0968",
+   "event_id": 5,
+   "phone": "13810020968",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0044",
+   "event_id": 2,
+   "phone": "13810021113",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0755",
+   "event_id": 2,
+   "phone": "13810020755",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0942",
+   "event_id": 4,
+   "phone": "13810020942",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0857",
+   "event_id": 4,
+   "phone": "13810020857",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0810",
+   "event_id": 2,
+   "phone": "13810020810",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0020",
+   "event_id": 1,
+   "phone": "13810000021",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0141",
+   "event_id": 3,
+   "phone": "13810020141",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0003",
+   "event_id": 5,
+   "phone": "13810020003",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0486",
+   "event_id": 3,
+   "phone": "13810020486",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0833",
+   "event_id": 5,
+   "phone": "13810020833",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1000",
+   "event_id": 2,
+   "phone": "13810021000",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0485",
+   "event_id": 2,
+   "phone": "13810020485",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0144",
+   "event_id": 6,
+   "phone": "13810020144",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0877",
+   "event_id": 4,
+   "phone": "13810020877",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0683",
+   "event_id": 5,
+   "phone": "13810020683",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0317",
+   "event_id": 4,
+   "phone": "13810020317",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0832",
+   "event_id": 4,
+   "phone": "13810020832",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0529",
+   "event_id": 6,
+   "phone": "13810020529",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1064",
+   "event_id": 6,
+   "phone": "13810021064",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0931",
+   "event_id": 3,
+   "phone": "13810020931",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0267",
+   "event_id": 4,
+   "phone": "13810020267",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0544",
+   "event_id": 6,
+   "phone": "13810020544",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0773",
+   "event_id": 5,
+   "phone": "13810020773",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0530",
+   "event_id": 2,
+   "phone": "13810020530",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0851",
+   "event_id": 3,
+   "phone": "13810020851",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0559",
+   "event_id": 6,
+   "phone": "13810020559",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0367",
+   "event_id": 4,
+   "phone": "13810020367",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0158",
+   "event_id": 5,
+   "phone": "13810020158",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1009",
+   "event_id": 6,
+   "phone": "13810021009",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0074",
+   "event_id": 6,
+   "phone": "13810020074",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0825",
+   "event_id": 2,
+   "phone": "13810020825",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0815",
+   "event_id": 2,
+   "phone": "13810020815",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1043",
+   "event_id": 5,
+   "phone": "13810021043",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0009",
+   "event_id": 6,
+   "phone": "13810020009",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0026",
+   "event_id": 1,
+   "phone": "13810000027",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0071",
+   "event_id": 3,
+   "phone": "13810020071",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0495",
+   "event_id": 2,
+   "phone": "13810020495",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0675",
+   "event_id": 2,
+   "phone": "13810020675",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0339",
+   "event_id": 6,
+   "phone": "13810020339",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0197",
+   "event_id": 4,
+   "phone": "13810020197",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0665",
+   "event_id": 2,
+   "phone": "13810020665",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0707",
+   "event_id": 4,
+   "phone": "13810020707",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0647",
+   "event_id": 4,
+   "phone": "13810020647",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0156",
+   "event_id": 3,
+   "phone": "13810020156",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0026",
+   "event_id": 2,
+   "phone": "13810021095",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0366",
+   "event_id": 3,
+   "phone": "13810020366",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0965",
+   "event_id": 2,
+   "phone": "13810020965",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0543",
+   "event_id": 5,
+   "phone": "13810020543",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0250",
+   "event_id": 2,
+   "phone": "13810020250",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0191",
+   "event_id": 3,
+   "phone": "13810020191",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0133",
+   "event_id": 5,
+   "phone": "13810020133",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0545",
+   "event_id": 2,
+   "phone": "13810020545",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0869",
+   "event_id": 6,
+   "phone": "13810020869",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0035",
+   "event_id": 2,
+   "phone": "13810021104",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0904",
+   "event_id": 6,
+   "phone": "13810020904",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0553",
+   "event_id": 5,
+   "phone": "13810020553",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0662",
+   "event_id": 4,
+   "phone": "13810020662",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0771",
+   "event_id": 3,
+   "phone": "13810020771",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0393",
+   "event_id": 5,
+   "phone": "13810020393",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1029",
+   "event_id": 6,
+   "phone": "13810021029",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0693",
+   "event_id": 5,
+   "phone": "13810020693",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0739",
+   "event_id": 6,
+   "phone": "13810020739",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0115",
+   "event_id": 2,
+   "phone": "13810020115",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0052",
+   "event_id": 4,
+   "phone": "13810020052",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0034",
+   "event_id": 2,
+   "phone": "13810021103",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0852",
+   "event_id": 4,
+   "phone": "13810020852",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0601",
+   "event_id": 3,
+   "phone": "13810020601",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0282",
+   "event_id": 4,
+   "phone": "13810020282",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0412",
+   "event_id": 4,
+   "phone": "13810020412",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0896",
+   "event_id": 3,
+   "phone": "13810020896",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0743",
+   "event_id": 5,
+   "phone": "13810020743",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1061",
+   "event_id": 3,
+   "phone": "13810021061",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0149",
+   "event_id": 6,
+   "phone": "13810020149",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0937",
+   "event_id": 4,
+   "phone": "13810020937",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0901",
+   "event_id": 3,
+   "phone": "13810020901",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0746",
+   "event_id": 3,
+   "phone": "13810020746",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0015",
+   "event_id": 1,
+   "phone": "13810000016",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0827",
+   "event_id": 4,
+   "phone": "13810020827",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0293",
+   "event_id": 5,
+   "phone": "13810020293",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0470",
+   "event_id": 2,
+   "phone": "13810020470",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0048",
+   "event_id": 1,
+   "phone": "13810000049",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0867",
+   "event_id": 4,
+   "phone": "13810020867",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1014",
+   "event_id": 6,
+   "phone": "13810021014",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0538",
+   "event_id": 5,
+   "phone": "13810020538",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0308",
+   "event_id": 5,
+   "phone": "13810020308",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0566",
+   "event_id": 3,
+   "phone": "13810020566",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0728",
+   "event_id": 5,
+   "phone": "13810020728",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0213",
+   "event_id": 5,
+   "phone": "13810020213",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0447",
+   "event_id": 4,
+   "phone": "13810020447",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0714",
+   "event_id": 6,
+   "phone": "13810020714",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0973",
+   "event_id": 5,
+   "phone": "13810020973",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0122",
+   "event_id": 4,
+   "phone": "13810020122",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0239",
+   "event_id": 6,
+   "phone": "13810020239",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0637",
+   "event_id": 4,
+   "phone": "13810020637",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0830",
+   "event_id": 2,
+   "phone": "13810020830",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0963",
+   "event_id": 5,
+   "phone": "13810020963",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1056",
+   "event_id": 3,
+   "phone": "13810021056",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0697",
+   "event_id": 4,
+   "phone": "13810020697",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0636",
+   "event_id": 3,
+   "phone": "13810020636",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0930",
+   "event_id": 2,
+   "phone": "13810020930",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0667",
+   "event_id": 4,
+   "phone": "13810020667",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0050",
+   "event_id": 2,
+   "phone": "13810020050",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0440",
+   "event_id": 2,
+   "phone": "13810020440",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0838",
+   "event_id": 5,
+   "phone": "13810020838",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0342",
+   "event_id": 4,
+   "phone": "13810020342",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0370",
+   "event_id": 2,
+   "phone": "13810020370",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0550",
+   "event_id": 2,
+   "phone": "13810020550",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0052",
+   "event_id": 4,
+   "phone": "13810021121",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0791",
+   "event_id": 3,
+   "phone": "13810020791",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1062",
+   "event_id": 4,
+   "phone": "13810021062",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0663",
+   "event_id": 5,
+   "phone": "13810020663",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0389",
+   "event_id": 6,
+   "phone": "13810020389",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0311",
+   "event_id": 3,
+   "phone": "13810020311",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0099",
+   "event_id": 6,
+   "phone": "13810020099",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0114",
+   "event_id": 6,
+   "phone": "13810020114",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0821",
+   "event_id": 3,
+   "phone": "13810020821",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0532",
+   "event_id": 4,
+   "phone": "13810020532",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0093",
+   "event_id": 5,
+   "phone": "13810020093",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0750",
+   "event_id": 2,
+   "phone": "13810020750",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0207",
+   "event_id": 4,
+   "phone": "13810020207",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0271",
+   "event_id": 3,
+   "phone": "13810020271",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0523",
+   "event_id": 5,
+   "phone": "13810020523",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0479",
+   "event_id": 6,
+   "phone": "13810020479",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0176",
+   "event_id": 3,
+   "phone": "13810020176",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0521",
+   "event_id": 3,
+   "phone": "13810020521",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1021",
+   "event_id": 3,
+   "phone": "13810021021",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0806",
+   "event_id": 3,
+   "phone": "13810020806",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0932",
+   "event_id": 4,
+   "phone": "13810020932",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0699",
+   "event_id": 6,
+   "phone": "13810020699",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0522",
+   "event_id": 4,
+   "phone": "13810020522",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0533",
+   "event_id": 5,
+   "phone": "13810020533",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0253",
+   "event_id": 5,
+   "phone": "13810020253",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0651",
+   "event_id": 3,
+   "phone": "13810020651",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0592",
+   "event_id": 4,
+   "phone": "13810020592",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0822",
+   "event_id": 4,
+   "phone": "13810020822",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0140",
+   "event_id": 2,
+   "phone": "13810020140",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0439",
+   "event_id": 6,
+   "phone": "13810020439",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0299",
+   "event_id": 6,
+   "phone": "13810020299",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0690",
+   "event_id": 2,
+   "phone": "13810020690",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1010",
+   "event_id": 2,
+   "phone": "13810021010",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0079",
+   "event_id": 6,
+   "phone": "13810020079",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0173",
+   "event_id": 5,
+   "phone": "13810020173",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0036",
+   "event_id": 1,
+   "phone": "13810000037",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0291",
+   "event_id": 3,
+   "phone": "13810020291",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0280",
+   "event_id": 2,
+   "phone": "13810020280",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1037",
+   "event_id": 4,
+   "phone": "13810021037",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0272",
+   "event_id": 4,
+   "phone": "13810020272",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0828",
+   "event_id": 5,
+   "phone": "13810020828",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0032",
+   "event_id": 2,
+   "phone": "13810021101",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0044",
+   "event_id": 6,
+   "phone": "13810020044",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1069",
+   "event_id": 6,
+   "phone": "13810021069",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0116",
+   "event_id": 3,
+   "phone": "13810020116",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0151",
+   "event_id": 3,
+   "phone": "13810020151",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0736",
+   "event_id": 3,
+   "phone": "13810020736",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0001",
+   "event_id": 3,
+   "phone": "13810020001",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0469",
+   "event_id": 6,
+   "phone": "13810020469",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0725",
+   "event_id": 2,
+   "phone": "13810020725",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0638",
+   "event_id": 5,
+   "phone": "13810020638",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0021",
+   "event_id": 1,
+   "phone": "13810000022",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0219",
+   "event_id": 6,
+   "phone": "13810020219",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0143",
+   "event_id": 5,
+   "phone": "13810020143",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0465",
+   "event_id": 2,
+   "phone": "13810020465",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0257",
+   "event_id": 4,
+   "phone": "13810020257",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0797",
+   "event_id": 4,
+   "phone": "13810020797",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0491",
+   "event_id": 3,
+   "phone": "13810020491",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0702",
+   "event_id": 4,
+   "phone": "13810020702",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0816",
+   "event_id": 3,
+   "phone": "13810020816",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0682",
+   "event_id": 4,
+   "phone": "13810020682",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0005",
+   "event_id": 1,
+   "phone": "13810000006",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0039",
+   "event_id": 6,
+   "phone": "13810020039",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0000",
+   "event_id": 2,
+   "phone": "13810020000",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0426",
+   "event_id": 3,
+   "phone": "13810020426",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0045",
+   "event_id": 1,
+   "phone": "13810000046",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0059",
+   "event_id": 2,
+   "phone": "13810000060",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0289",
+   "event_id": 6,
+   "phone": "13810020289",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0898",
+   "event_id": 5,
+   "phone": "13810020898",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0858",
+   "event_id": 5,
+   "phone": "13810020858",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0016",
+   "event_id": 2,
+   "phone": "13810021085",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0243",
+   "event_id": 5,
+   "phone": "13810020243",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0391",
+   "event_id": 3,
+   "phone": "13810020391",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0907",
+   "event_id": 4,
+   "phone": "13810020907",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0975",
+   "event_id": 2,
+   "phone": "13810020975",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0986",
+   "event_id": 3,
+   "phone": "13810020986",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0400",
+   "event_id": 2,
+   "phone": "13810020400",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0988",
+   "event_id": 5,
+   "phone": "13810020988",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0352",
+   "event_id": 4,
+   "phone": "13810020352",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0163",
+   "event_id": 5,
+   "phone": "13810020163",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0027",
+   "event_id": 1,
+   "phone": "13810000028",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0025",
+   "event_id": 1,
+   "phone": "13810000026",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0625",
+   "event_id": 2,
+   "phone": "13810020625",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0836",
+   "event_id": 3,
+   "phone": "13810020836",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0038",
+   "event_id": 2,
+   "phone": "13810021107",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0873",
+   "event_id": 5,
+   "phone": "13810020873",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0010",
+   "event_id": 1,
+   "phone": "13810000011",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0361",
+   "event_id": 3,
+   "phone": "13810020361",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0131",
+   "event_id": 3,
+   "phone": "13810020131",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0658",
+   "event_id": 5,
+   "phone": "13810020658",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0258",
+   "event_id": 5,
+   "phone": "13810020258",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0033",
+   "event_id": 2,
+   "phone": "13810021102",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0703",
+   "event_id": 5,
+   "phone": "13810020703",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0350",
+   "event_id": 2,
+   "phone": "13810020350",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0726",
+   "event_id": 3,
+   "phone": "13810020726",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0603",
+   "event_id": 5,
+   "phone": "13810020603",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0042",
+   "event_id": 2,
+   "phone": "13810021111",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0803",
+   "event_id": 5,
+   "phone": "13810020803",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0259",
+   "event_id": 6,
+   "phone": "13810020259",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0928",
+   "event_id": 5,
+   "phone": "13810020928",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0464",
+   "event_id": 6,
+   "phone": "13810020464",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0030",
+   "event_id": 2,
+   "phone": "13810021099",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0688",
+   "event_id": 5,
+   "phone": "13810020688",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0788",
+   "event_id": 5,
+   "phone": "13810020788",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0654",
+   "event_id": 6,
+   "phone": "13810020654",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0546",
+   "event_id": 3,
+   "phone": "13810020546",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0252",
+   "event_id": 4,
+   "phone": "13810020252",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0012",
+   "event_id": 1,
+   "phone": "13810000013",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0394",
+   "event_id": 6,
+   "phone": "13810020394",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0421",
+   "event_id": 3,
+   "phone": "13810020421",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1031",
+   "event_id": 3,
+   "phone": "13810021031",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0843",
+   "event_id": 5,
+   "phone": "13810020843",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0002",
+   "event_id": 2,
+   "phone": "13810021071",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0712",
+   "event_id": 4,
+   "phone": "13810020712",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0049",
+   "event_id": 6,
+   "phone": "13810020049",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0639",
+   "event_id": 6,
+   "phone": "13810020639",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0089",
+   "event_id": 6,
+   "phone": "13810020089",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0101",
+   "event_id": 3,
+   "phone": "13810020101",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0987",
+   "event_id": 4,
+   "phone": "13810020987",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0139",
+   "event_id": 6,
+   "phone": "13810020139",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0024",
+   "event_id": 2,
+   "phone": "13810021093",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0333",
+   "event_id": 5,
+   "phone": "13810020333",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0404",
+   "event_id": 6,
+   "phone": "13810020404",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0787",
+   "event_id": 4,
+   "phone": "13810020787",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0420",
+   "event_id": 2,
+   "phone": "13810020420",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0991",
+   "event_id": 3,
+   "phone": "13810020991",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0155",
+   "event_id": 2,
+   "phone": "13810020155",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0563",
+   "event_id": 5,
+   "phone": "13810020563",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0242",
+   "event_id": 4,
+   "phone": "13810020242",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0019",
+   "event_id": 6,
+   "phone": "13810020019",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0108",
+   "event_id": 5,
+   "phone": "13810020108",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0641",
+   "event_id": 3,
+   "phone": "13810020641",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0652",
+   "event_id": 4,
+   "phone": "13810020652",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0049",
+   "event_id": 1,
+   "phone": "13810000050",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0392",
+   "event_id": 4,
+   "phone": "13810020392",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0349",
+   "event_id": 6,
+   "phone": "13810020349",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0038",
+   "event_id": 5,
+   "phone": "13810020038",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0379",
+   "event_id": 6,
+   "phone": "13810020379",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0617",
+   "event_id": 4,
+   "phone": "13810020617",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0103",
+   "event_id": 5,
+   "phone": "13810020103",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0033",
+   "event_id": 5,
+   "phone": "13810020033",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1055",
+   "event_id": 2,
+   "phone": "13810021055",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-N0043",
+   "event_id": 2,
+   "phone": "13810021112",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0551",
+   "event_id": 3,
+   "phone": "13810020551",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0015",
+   "event_id": 2,
+   "phone": "13810020015",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0989",
+   "event_id": 6,
+   "phone": "13810020989",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0508",
+   "event_id": 5,
+   "phone": "13810020508",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1020",
+   "event_id": 2,
+   "phone": "13810021020",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0026",
+   "event_id": 3,
+   "phone": "13810020026",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1030",
+   "event_id": 2,
+   "phone": "13810021030",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0058",
+   "event_id": 5,
+   "phone": "13810020058",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-D0043",
+   "event_id": 1,
+   "phone": "13810000044",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1050",
+   "event_id": 2,
+   "phone": "13810021050",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1003",
+   "event_id": 5,
+   "phone": "13810021003",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0434",
+   "event_id": 6,
+   "phone": "13810020434",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C1008",
+   "event_id": 5,
+   "phone": "13810021008",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0119",
+   "event_id": 6,
+   "phone": "13810020119",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0835",
+   "event_id": 2,
+   "phone": "13810020835",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0430",
+   "event_id": 2,
+   "phone": "13810020430",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0279",
+   "event_id": 6,
+   "phone": "13810020279",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0053",
+   "event_id": 5,
+   "phone": "13810020053",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0241",
+   "event_id": 3,
+   "phone": "13810020241",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0100",
+   "event_id": 2,
+   "phone": "13810020100",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0777",
+   "event_id": 4,
+   "phone": "13810020777",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0210",
+   "event_id": 2,
+   "phone": "13810020210",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0908",
+   "event_id": 5,
+   "phone": "13810020908",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0983",
+   "event_id": 5,
+   "phone": "13810020983",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  },
+  {
+   "legacy_id": "LEG-C0844",
+   "event_id": 6,
+   "phone": "13810020844",
+   "reason": "同一 (event_id, phone) 已存在，跳过"
+  }
+ ],
+ "over_capacity": [
+  {
+   "legacy_id": "LEG-O0001",
+   "event_id": 5,
+   "phone": "13810021126",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0005",
+   "event_id": 5,
+   "phone": "13810021130",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0000",
+   "event_id": 5,
+   "phone": "13810021125",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0010",
+   "event_id": 5,
+   "phone": "13810021135",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0008",
+   "event_id": 5,
+   "phone": "13810021133",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0007",
+   "event_id": 5,
+   "phone": "13810021132",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0002",
+   "event_id": 5,
+   "phone": "13810021127",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0013",
+   "event_id": 5,
+   "phone": "13810021138",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0006",
+   "event_id": 5,
+   "phone": "13810021131",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0014",
+   "event_id": 5,
+   "phone": "13810021139",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0003",
+   "event_id": 5,
+   "phone": "13810021128",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0009",
+   "event_id": 5,
+   "phone": "13810021134",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0004",
+   "event_id": 5,
+   "phone": "13810021129",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0012",
+   "event_id": 5,
+   "phone": "13810021137",
+   "reason": "场次已满，旧数据不挤占名额"
+  },
+  {
+   "legacy_id": "LEG-O0011",
+   "event_id": 5,
+   "phone": "13810021136",
+   "reason": "场次已满，旧数据不挤占名额"
+  }
+ ]
+}
