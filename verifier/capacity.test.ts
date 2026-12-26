@@ -10,7 +10,7 @@ describe("名额与并发", () => {
     const before = await get(`/api/events/${E1}`);
     expect(before.body.data.remaining).toBe(5);
     const resps = await concurrent(
-      Array.from({ length: 20 }, (_, i) =>
+      Array.from({ length: 20 }, (_, i) => () =>
         post(`/api/events/${E1}/registrations`, { phone: `1391110${String(1000 + i)}`, name: `并发甲${i}` })
       )
     );

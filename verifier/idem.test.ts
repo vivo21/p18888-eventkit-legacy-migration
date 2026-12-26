@@ -35,7 +35,7 @@ describe("幂等提交", () => {
 
   it("i4 并发同键 10 笔：库里恰一行、至多一个 201", async () => {
     const resps = await concurrent(
-      Array.from({ length: 10 }, () =>
+      Array.from({ length: 10 }, () => () =>
         post(`/api/events/${E3}/registrations`, { phone: "13980000002", name: "幂等乙", idem_key: "idem-A2" })
       )
     );

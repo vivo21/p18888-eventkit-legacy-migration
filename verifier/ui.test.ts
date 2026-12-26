@@ -79,7 +79,7 @@ describe("UI：迁移后的界面增量", () => {
       "/api/events/5/registrations": (r) =>
         r.init?.method === "POST"
           ? new Promise((resolve) => {
-              inflightResolve = () => resolve({ status: 201, body: { code: 0, data: { id: 1, status: "registered" }, msg: "ok" } } as Response);
+              inflightResolve = () => resolve({ status: 201, body: { code: 0, data: { id: 1, status: "registered" }, msg: "ok" } });
             })
           : regsRoute(),
       "/api/events": eventsRoute,
