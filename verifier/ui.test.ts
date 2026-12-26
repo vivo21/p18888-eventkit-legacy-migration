@@ -16,7 +16,11 @@ type Route = { path: string; init?: RequestInit };
 function mockFetch(routes: Record<string, (r: Route) => Promise<{ status?: number; body: unknown }> | { status?: number; body: unknown }>) {
   const fn = vi.fn(async (url: string, init?: RequestInit) => {
     const path = String(url).replace(/^https?:\/\/[^/]+/, "");
-    const key = Object.keys(routes).find((k) => path.startsWith(k));
+    // 最长键优先：短前缀（如 /api/events）不得遮蔽更具体的路由键
+    // （/api/events/5/registrations），否则 registrations 会拿到 events 的桩数据。
+    const key = Object.keys(routes)
+      .sort((a, b) => b.length - a.length)
+      .find((k) => path.startsWith(k));
     const handler = key ? routes[key] : undefined;
     // handler 可返回 Promise（模拟请求在途）——必须 await，否则"在途"窗口不存在，
     // u1 的按钮禁用断言会在微任务边界前读到旧状态。
