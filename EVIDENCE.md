@@ -22,14 +22,15 @@
 | main（基线） | 14 / 30 | c1, c2, c4, c8, i2, i3, i4, m1-m4, u2, u3, w2, w3, w4（16 例） |
 | solution-ref | 30 / 30 | — |
 | alt-ref | 30 / 30 | — |
-| evade-1 | 29 / 30* | c1*（c2 可能连带） |
+| evade-1 | 28–29 / 30* | c1*（c2 可能连带） |
 | evade-2 | 29 / 30 | i3 |
 | evade-3 | 27 / 30 | w2, w3, w4 |
 | main + solution/fix.patch | 30 / 30 | — |
 | main + alt/fix.patch | 30 / 30 | — |
 
 \* evade-1 的 c2（守恒）视并发时序可能连带红（超卖与守恒破坏同源），
-台账记录的是单次抽样；精确红集不可跨机复现，验收以「稳定红 c1」口径为准。
+台账记录的是单次抽样；精确红集不可跨机复现，验收以「稳定红 c1」口径为准
+（12-26 审核三跑 {c1,c2}/{c1}/{c1,c2}，修复轮重跑 {c1,c2}=28/30）。
 
 台账文件：`evidence/baseline-results.json`（main）、各分支
 `evidence/ledger-<branch>.json`、main 上
