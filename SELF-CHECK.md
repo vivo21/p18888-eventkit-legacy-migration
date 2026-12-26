@@ -52,14 +52,6 @@ PostgreSQL 127.0.0.1:5433（库 `eventkit`）。结论：**判分链与交付物
   solution-ref 上跑出「main 30/30」；`git checkout -- .` 清理并确认
   `git branch --show-current` 为 main 后重跑，得 14/30。
 
-修复轮终验（2026-12-26，`tmp/p18888_fixcheck_1226`，`git clone --no-hardlinks`）：
-
-- main：MANIFEST 41 项 `sha256sum -c` 0 项不符；判分 16F/14P，红集与台账一致；
-- solution-ref：MANIFEST 49 项 0 不符；判分 30/30；
-- evade-3（clone HEAD 默认停在该分支，顺带复验）：判分 27/30，红 {w2, w3, w4}；
-- main + solution/fix.patch：判分 30/30（apply 后 10 文件 blob 与 solution-ref 一致）；
-- 全库禁词扫描（六分支含两份补丁）0 命中。
-
 ## 4. 判分器不可被做题者改动
 
 六分支上 `verifier/`、`vitest.config.ts`、`scripts/seed.mjs`、
@@ -95,5 +87,5 @@ PostgreSQL 127.0.0.1:5433（库 `eventkit`）。结论：**判分链与交付物
 - **P2-2 evade-1 口径**：审核三跑实测红集 {c1,c2}/{c1}/{c1,c2}，证明「恰好红 {c1}」
   不是确定断言 → TASK/EVIDENCE/SELF-CHECK 统一改为「稳定红 {c1}，c2 视时序
   可能连带红」。判分器未动。
-- 修复后全矩阵重跑见 §2 表格台账，并经全新 clone 终验（见 §3 修复轮终验段）；
-  判分资产 tree 哈希不受影响（改动仅注释与文档，均不在资产清单路径内）。
+- 修复后全矩阵重跑见 §2 表格台账；判分资产 tree 哈希不受影响（改动仅注释与文档，
+  均不在资产清单路径内）。
