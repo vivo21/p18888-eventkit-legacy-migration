@@ -76,3 +76,13 @@ advisory 锁），判分均 30/30；两条补丁通道 `git apply` 后也均 30/
 
 见 `SELF-CHECK.md` §复验：`git clone` 到全新目录 → `npm install` →
 `bash verifier/run.sh`，main 基线 14 红 / solution-ref 30 绿当场复现。
+
+## 7. 独立运行验证（2027-01-02，订单消息 #7296 补证）
+
+应平台客诉助手反馈补做：全新 clone（HEAD=34e8bb8）上重跑三场景——
+main 基线 16 红/14 绿（红集与本文件 §2 台账逐例一致）、solution-ref 30/30、
+main+solution/fix.patch 30/30；环境 Node v22.23.4 / npm 10.9.9 /
+PostgreSQL 17.6 / vitest 2.1.8。环境版本、复现步骤、预期 vs 实际与
+文件/行号定位见 `evidence/VERIFICATION-20270102.md`，
+脱敏原始输出在 `evidence/verify-20270102/`（main.log / solution-ref.log /
+main-plus-fixpatch.log）。本轮未改动任何代码与判分资产。
